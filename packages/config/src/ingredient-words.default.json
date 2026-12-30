@@ -1080,6 +1080,78 @@
       ["ة", ""]
     ]
   },
+  "tr": {
+    "preparation": [
+      "doğranmış",
+      "dilimlenmiş",
+      "küp küp doğranmış",
+      "ezilmiş",
+      "rendelenmiş",
+      "soyulmuş",
+      "süzülmüş",
+      "yıkanmış",
+      "suyu çıkarılmış",
+      "kabuğu rendelenmiş",
+      "dörde bölünmüş",
+      "ikiye bölünmüş",
+      "kenarları kesilmiş",
+      "telli rendelenmiş",
+      "yırtılmış",
+      "küp doğranmış",
+      "çekirdeği çıkarılmış",
+      "çekirdekleri çıkarılmış",
+      "ayıklanmış",
+      "ufalanmış",
+      "çırpılmış",
+      "eritilmiş",
+      "yumuşatılmış",
+      "ince",
+      "ince ince",
+      "kabaca",
+      "kalın",
+      "taze",
+      "hafifçe"
+    ],
+    "joiners": ["ve"],
+    "together": ["ve", "&", "+"],
+    "alternatives": ["veya", "ve/veya", "/"],
+    "connectors": ["için"],
+    "endsBefore": ["içinde", "ile", "için", "yaklaşık"],
+    "notFoods": [
+      "ve",
+      "veya",
+      "bir",
+      "biraz",
+      "daha",
+      "yaklaşık",
+      "kal",
+      "kcal"
+    ],
+    "approximately": [
+      "yaklaşık",
+      "aşağı yukarı",
+      "takriben",
+      "ca."
+    ],
+    "sizes": ["büyük", "orta", "küçük"],
+    "forms": [
+      "julyen",
+      "parça",
+      "parçalar",
+      "küp",
+      "küpler",
+      "fileto",
+      "dilim",
+      "dilimler",
+      "çubuk",
+      "çubuklar",
+      "kabuk"
+    ],
+    "inflections": [
+      ["lar", ""],
+      ["ler", ""]
+    ]
+  },
   "cs": {
     "preparation": [
       "nasekaný",

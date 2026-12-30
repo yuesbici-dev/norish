@@ -1,0 +1,84 @@
+{
+  "page": {
+    "title": "Takvim"
+  },
+  "mobile": {
+    "today": "Bugün",
+    "scrollToToday": "Bugüne git",
+    "planRecipe": "Tarif planla"
+  },
+  "today": {
+    "openRecipe": "Tarifi aç",
+    "move": "Taşı…",
+    "removeMessage": "{name}, {day} gününün {slot} öğününden kaldırılıyor.",
+    "moveTitle": "Taşı"
+  },
+  "editNote": {
+    "title": "Notu Düzenle",
+    "noteLabel": "Not",
+    "notePlaceholder": "Not gir..."
+  },
+  "weekdays": {
+    "mon": "Pzt",
+    "tue": "Sal",
+    "wed": "Çar",
+    "thu": "Per",
+    "fri": "Cum",
+    "sat": "Cmt",
+    "sun": "Paz"
+  },
+  "timeline": {
+    "noItems": "Planlanan öğe yok",
+    "goToRecipe": "Tarife git",
+    "addItem": "Öğe ekle",
+    "untitled": "Başlıksız",
+    "serving": "porsiyon",
+    "servings": "porsiyon",
+    "noImage": "Görsel yok",
+    "recipe": "Tarif",
+    "note": "Not"
+  },
+  "editPlannedRecipe": {
+    "title": "Planlanan Tarifi Düzenle",
+    "date": "Tarih",
+    "slot": "Öğün"
+  },
+  "panel": {
+    "addToCalendar": "Takvime Ekle",
+    "addRecipe": "Tarif Ekle",
+    "noDaysAvailable": "Uygun gün yok.",
+    "searchPlaceholder": "Tarif ara veya not ekle...",
+    "addNote": "Not Ekle: {input}",
+    "randomRecipe": "Rastgele Tarif",
+    "noRecipesFound": "Tarif bulunamadı.",
+    "failedToLoadRecipes": "Tarifler yüklenemedi.",
+    "searchOrAddNote": "Tarif ara veya not ekle",
+    "random": "Rastgele tarif",
+    "planThisRecipe": "Bu tarifi planla",
+    "planOnDay": "{name} tarifini {day} gününe planla",
+    "addToDay": "{day} gününe ekle"
+  },
+  "caldav": {
+    "syncStarted": "CalDAV senkronizasyonu başladı",
+    "syncStartedDescription": "Senkronize edilecek öğe: {queued}",
+    "syncStartedWithFailures": "Senkronize edilecek öğe: {queued}. Kuyruğa alınamayan: {failed}",
+    "configSaved": "Yapılandırma kaydedildi",
+    "configSavedDescription": "CalDAV ayarların kaydedildi.",
+    "configDeleted": "Yapılandırma silindi",
+    "configDeletedDescription": "CalDAV ayarların kaldırıldı.",
+    "retryStarted": "Senkronizasyon başladı",
+    "retryStartedDescription": "Bekleyen ve başarısız öğeler yeniden deneniyor…"
+  },
+  "widgets": {
+    "nothingPlanned": "Planlanan bir şey yok",
+    "signIn": "Giriş yapmak için Norish'i aç",
+    "open": "Norish'i Aç",
+    "more": "+{count} daha"
+  },
+  "plans": {
+    "label": "Plan",
+    "both": "Her iki plan",
+    "all": "Tüm planlar",
+    "withHousehold": "Sen ve {name}"
+  }
+}

@@ -50,7 +50,11 @@
     "hodiny",
     "hodin",
     "hod",
-    "hod."
+    "hod.",
+    "saat",
+    "saatler",
+    "sa",
+    "sa."
   ],
   "minutes": [
     "minute",
@@ -87,7 +91,11 @@
     "دقيقه",
     "د",
     "minutu",
-    "min."
+    "min.",
+    "dakika",
+    "dakikalar",
+    "dk",
+    "dk."
   ],
   "seconds": [
     "second",
@@ -129,6 +137,10 @@
     "vteřina",
     "vteřinu",
     "vteřiny",
-    "vteřin"
+    "vteřin",
+    "saniye",
+    "saniyeler",
+    "sn",
+    "sn."
   ]
 }

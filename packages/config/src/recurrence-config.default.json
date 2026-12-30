@@ -1146,6 +1146,90 @@
           "rule": "day"
         }
       ]
+    },
+    "tr": {
+      "everyWords": ["her"],
+      "otherWords": ["başka", "diğer"],
+      "onWords": ["günü", "de", "da"],
+      "numberWords": {
+        "bir": 1,
+        "iki": 2,
+        "üç": 3,
+        "dört": 4,
+        "beş": 5,
+        "altı": 6,
+        "yedi": 7,
+        "sekiz": 8,
+        "dokuz": 9,
+        "on": 10
+      },
+      "unitWords": {
+        "day": ["gün", "günler", "günlük"],
+        "week": ["hafta", "haftalar", "haftalık"],
+        "month": ["ay", "aylar", "aylık"],
+        "year": ["yıl", "yıllar", "yıllık", "sene"]
+      },
+      "weekdayWords": {
+        "pazar": 0,
+        "paz": 0,
+        "pazartesi": 1,
+        "pzt": 1,
+        "salı": 2,
+        "sali": 2,
+        "sal": 2,
+        "çarşamba": 3,
+        "carsamba": 3,
+        "çar": 3,
+        "perşembe": 4,
+        "persembe": 4,
+        "per": 4,
+        "cuma": 5,
+        "cum": 5,
+        "cumartesi": 6,
+        "cmt": 6
+      },
+      "intervalHints": [
+        {
+          "phrases": ["her gün", "günlük"],
+          "interval": 1,
+          "rule": "day"
+        },
+        {
+          "phrases": ["gün aşırı"],
+          "interval": 2,
+          "rule": "day"
+        },
+        {
+          "phrases": ["her hafta", "haftalık"],
+          "interval": 1,
+          "rule": "week"
+        },
+        {
+          "phrases": ["iki haftada bir"],
+          "interval": 2,
+          "rule": "week"
+        },
+        {
+          "phrases": ["her ay", "aylık"],
+          "interval": 1,
+          "rule": "month"
+        },
+        {
+          "phrases": ["iki ayda bir"],
+          "interval": 2,
+          "rule": "month"
+        },
+        {
+          "phrases": ["her yıl", "yıllık"],
+          "interval": 1,
+          "rule": "year"
+        },
+        {
+          "phrases": ["iki yılda bir"],
+          "interval": 2,
+          "rule": "year"
+        }
+      ]
     }
   }
 }

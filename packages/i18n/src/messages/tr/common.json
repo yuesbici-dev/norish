@@ -1,0 +1,381 @@
+{
+  "actions": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "duplicate": "Çoğalt",
+    "edit": "Düzenle",
+    "create": "Oluştur",
+    "add": "Ekle",
+    "remove": "Kaldır",
+    "close": "Kapat",
+    "apply": "Uygula",
+    "reset": "Sıfırla",
+    "clear": "Temizle",
+    "selectAll": "Tümünü seç",
+    "deselectAll": "Seçimi kaldır",
+    "confirm": "Onayla",
+    "back": "Geri",
+    "next": "İleri",
+    "done": "Bitti",
+    "retry": "Tekrar dene",
+    "submit": "Gönder",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "sort": "Sırala",
+    "import": "İçe aktar",
+    "aiImport": "AI ile içe aktar",
+    "importWithAI": "AI ile içe aktar",
+    "goHome": "Ana Sayfaya Git",
+    "test": "Test et",
+    "format": "Biçimlendir",
+    "saveChanges": "Değişiklikleri Kaydet"
+  },
+  "secret": {
+    "reveal": "Gizli değeri göster",
+    "hide": "Gizli değeri gizle",
+    "clear": "Kayıtlı değeri kaldır",
+    "keepsCurrent": "Kayıtlı değeri korumak için boş bırak."
+  },
+  "status": {
+    "loading": "Yükleniyor...",
+    "saving": "Kaydediliyor...",
+    "error": "Hata",
+    "success": "Başarılı",
+    "noResults": "Sonuç bulunamadı",
+    "changing": "Değiştiriliyor…",
+    "copied": "Kopyalandı"
+  },
+  "filters": {
+    "title": "Filtreler",
+    "search": "Ara",
+    "searchIn": "Şurada ara",
+    "sort": "Sırala",
+    "mode": "Mod",
+    "modeAll": "Tümü",
+    "modeAny": "Herhangi biri",
+    "tags": "Etiketler",
+    "searchTags": "Etiket ara",
+    "favoritesAndRating": "Favoriler ve Puan",
+    "favorites": "Favoriler",
+    "pantry": "Kiler",
+    "pantryOnly": "Evde bulunan malzemeler",
+    "cookingTime": "Pişirme süresi",
+    "cookingTimeUnder15": "<15 dk",
+    "cookingTimeUnder30": "<30 dk",
+    "cookingTimeUnder60": "<60 dk",
+    "cookingTimeUnder120": "<120 dk",
+    "from": "Başlangıç",
+    "categories": "Kategoriler",
+    "sortByTitle": "Başlık",
+    "sortByDate": "Tarih",
+    "clearFilters": "Filtreleri temizle",
+    "minRating": "Minimum puan",
+    "minRatingStars": "5 üzerinden en az {count}"
+  },
+  "time": {
+    "minutes": "dk",
+    "hours": "sa"
+  },
+  "validation": {
+    "required": "Bu alan zorunludur",
+    "invalidUrl": "Lütfen geçerli bir URL girin",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin"
+  },
+  "errors": {
+    "operationFailed": "İşlem başarısız oldu",
+    "nameCannotBeEmpty": "Ad boş olamaz",
+    "technicalDetails": "Bir şeyler ters gitti. Teknik ayrıntılar için tarayıcı konsolunu kontrol edin.",
+    "noAnswer": "Sunucu yanıt vermedi. Tekrar deneyin.",
+    "notInDemo": "Demo sürümünde kullanılamaz.",
+    "demoRateLimited": "Çok fazla değişiklik yapıldı, daha sonra tekrar deneyin."
+  },
+  "slots": {
+    "breakfast": "Kahvaltı",
+    "lunch": "Öğle yemeği",
+    "dinner": "Akşam yemeği",
+    "snack": "Atıştırmalık",
+    "chooseSlot": "Öğün seç"
+  },
+  "connection": {
+    "connecting": "Norish'e bağlanılıyor...",
+    "live": "Bağlı",
+    "offline": "Çevrimdışı",
+    "openDetails": "Bağlantı ayrıntıları"
+  },
+  "language": {
+    "title": "Dil"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Nora kafası karıştı.",
+    "message": "Gitmek istediğin yeri bulmak için etrafı kokluyor.",
+    "imageAlt": "Kafası karışmış Nora",
+    "shareLink": "Bu bağlantı artık çalışmıyor."
+  },
+  "errorPage": {
+    "title": "Bir şeyler ters gitti.",
+    "message": "Norish bu sayfada bir hatayla karşılaştı.",
+    "retry": "Tekrar dene"
+  },
+  "import": {
+    "url": {
+      "title": "Tarif içe aktar",
+      "label": "Tarif URL'si",
+      "placeholder": "https://ornek.com/tarifin",
+      "failed": "Tarif içe aktarılamadı",
+      "failedWithAI": "Tarif AI ile içe aktarılamadı"
+    },
+    "clipboard": {
+      "title": "Kopyaladığın bağlantıdan bir tarif içe aktarılsın mı?"
+    },
+    "paste": {
+      "title": "Yapıştırmadan içe aktar",
+      "label": "Tarif metni veya JSON-LD",
+      "placeholder": "Buraya bir tarif (düz metin) veya JSON-LD yapıştır...",
+      "characters": "{count} / {max} karakter",
+      "tooLarge": "Yapıştırılan içerik çok büyük",
+      "maxCharacters": "Tarif başına en fazla {max} karakter",
+      "importing": "Tarif içe aktarılıyor...",
+      "importingWithAI": "Tarif AI ile içe aktarılıyor...",
+      "inProgress": "İçe aktarma sürüyor, lütfen bekleyin...",
+      "failed": "İçe aktarma başarısız"
+    },
+    "image": {
+      "title": "Görselden İçe Aktar",
+      "dropzone": "Görselleri buraya bırakın veya göz atmak için tıklayın",
+      "paste": "yapıştırmak için",
+      "formats": "JPG, PNG, WebP, PDF desteklenir. Dosya başına en fazla 10MB.",
+      "invalidType": "Geçersiz dosya türü",
+      "notSupported": "{name} desteklenen bir görsel biçimi değil",
+      "tooLarge": "Dosya çok büyük",
+      "exceeds": "{name} 10MB sınırını aşıyor",
+      "tooMany": "Çok fazla dosya",
+      "maxFiles": "En fazla {max} dosyaya izin verilir",
+      "importing": "Görsellerden tarif içe aktarılıyor...",
+      "analyzing": "Görsellerin analiz ediliyor, lütfen bekleyin...",
+      "failed": "İçe aktarma başarısız",
+      "selectedCount": "{count} görsel seçildi - tek bir tarif olarak birleştirilecekler",
+      "library": "Kütüphane"
+    },
+    "menu": {
+      "description": "Bir URL'den içe aktar, fotoğraf tara veya sıfırdan başla."
+    }
+  },
+  "formatting": {
+    "title": "Biçimlendirme İpuçları",
+    "heading": "Başlık için satıra <strong>#</strong> ile başla",
+    "bold": "Kalın için <strong>**çift yıldız**</strong> içine al",
+    "recipeLink": "Başka bir tarife bağlanmak için <strong>/tarif adı</strong> yaz",
+    "ingredientMention": "Adıma bir malzeme eklemek için <strong>@</strong> yaz — kelime cümlende kalır, bağlantı ise altında bir çip olarak görünür",
+    "helpAriaLabel": "Biçimlendirme yardımı"
+  },
+  "tagInput": {
+    "placeholder": "Boşlukla ayırarak etiket yaz..."
+  },
+  "recurrence": {
+    "title": "Tekrarla",
+    "frequency": "Sıklık",
+    "interval": "Aralık",
+    "onDay": "Gün",
+    "daily": "Günlük",
+    "weekly": "Haftalık",
+    "monthly": "Aylık",
+    "yearly": "Yıllık",
+    "day": "gün",
+    "days": "gün",
+    "week": "hafta",
+    "weeks": "hafta",
+    "month": "ay",
+    "months": "ay",
+    "year": "yıl",
+    "years": "yıl",
+    "next": "Sonraki:",
+    "everyDay": "{interval, plural, =1 {Her gün} =2 {Gün aşırı} other {Her # günde bir}}",
+    "everyWeek": "{interval, plural, =1 {Her hafta} =2 {İki haftada bir} other {Her # haftada bir}}",
+    "everyMonth": "{interval, plural, =1 {Her ay} =2 {İki ayda bir} other {Her # ayda bir}}",
+    "everyYear": "{interval, plural, =1 {Her yıl} =2 {İki yılda bir} other {Her # yılda bir}}",
+    "onWeekday": "{weekday} günleri {repeat}",
+    "today": "bugün",
+    "tomorrow": "yarın",
+    "weekdays": {
+      "sun": "Paz",
+      "mon": "Pzt",
+      "tue": "Sal",
+      "wed": "Çar",
+      "thu": "Per",
+      "fri": "Cum",
+      "sat": "Cmt"
+    },
+    "weekdaysFull": {
+      "0": "Pazar",
+      "1": "Pazartesi",
+      "2": "Salı",
+      "3": "Çarşamba",
+      "4": "Perşembe",
+      "5": "Cuma",
+      "6": "Cumartesi"
+    }
+  },
+  "badges": {
+    "new": "Yeni"
+  },
+  "timer": {
+    "done": "Bitti",
+    "paused": "Duraklatıldı",
+    "done_action": "Bitti",
+    "one": "Zamanlayıcı",
+    "other": "Zamanlayıcı",
+    "label_one": "1 Zamanlayıcı",
+    "label_other": "{count} Zamanlayıcı",
+    "notification_body": "Zamanlayıcı tamamlandı!",
+    "notifications_disabled": "Bildirimler devre dışı",
+    "notifications_disabled_hint": "Zamanlayıcılar arka planda bittiğinde uyarı alman için tarayıcı ayarlarından bildirimleri etkinleştir.",
+    "more": "+{count} daha"
+  },
+  "offlineStatus": {
+    "title": "Bağlantı ve çevrimdışı durumu",
+    "connection": {
+      "heading": "Bağlantı",
+      "live": "Canlı",
+      "offline": "Çevrimdışı",
+      "forced": "Çevrimdışı (zorunlu)",
+      "liveDescription": "Norish'e bağlı. Değişiklikler yapıldıkça senkronize edilir.",
+      "offlineDescription": "Norish'e ulaşılamıyor. Önbelleğe alınmış veriler gösteriliyor; değişiklikler kuyruğa alınıp bağlantı dönünce senkronize edilecek.",
+      "forcedDescription": "Geliştirme amacıyla çevrimdışı modu zorlanıyor. Sunucuya erişilebiliyor ama her istek engelleniyor.",
+      "devBadge": "geliştirici"
+    },
+    "cache": {
+      "heading": "Çevrimdışı önbellek",
+      "recipes": "Tarifler",
+      "cookbooks": "Tarif defterleri",
+      "groceries": "Market listesi",
+      "stores": "Mağazalar",
+      "planned": "Bu hafta",
+      "dataAge": "{when} tarihli veri",
+      "dataAgeUnknown": "Henüz hazırlanmadı",
+      "wipe": "Önbelleğe alınmış verileri temizle",
+      "wipeConfirmBody": "Tariflerin, market listen, mağazaların ve planının çevrimdışı kopyası kaldırılsın mı? Kuyruktaki değişikliklerin korunur.",
+      "wipeConfirmOfflineBody": "Çevrimdışısın — şimdi temizlersen yeniden bağlanana kadar gösterilecek bir şey kalmaz. Kuyruktaki değişikliklerin korunur.",
+      "wipeConfirm": "Temizle",
+      "wipeCancel": "Koru"
+    },
+    "outbox": {
+      "heading": "Kuyruktaki değişiklikler",
+      "empty": "Kuyrukta bir şey yok — her şey senkronize edildi.",
+      "pending": "{count, plural, =0 {Bekleyen değişiklik yok} other {# değişiklik bekliyor}}",
+      "syncing": "{count, plural, =0 {Senkronize ediliyor} other {# değişiklik senkronize ediliyor}}",
+      "syncNow": "Şimdi senkronize et",
+      "retryAll": "Tümünü tekrar dene",
+      "otherHousehold": "Bazı değişiklikler başka bir hane için yapıldı. “Tümünü tekrar dene” onları şu an bulunduğun haneye gönderir.",
+      "discardAll": "Tümünü sil",
+      "discardConfirmBody": "{count, plural, one {Kuyruktaki # değişiklik kalıcı olarak silinsin mi? Gönderilmeyecek.} other {Kuyruktaki # değişiklik kalıcı olarak silinsin mi? Gönderilmeyecekler.}}",
+      "discardConfirm": "Sil",
+      "discardCancel": "Koru",
+      "status": {
+        "pending": "Senkronize ediliyor",
+        "parked": "İlgi gerekiyor",
+        "conflicted": "Çakışma"
+      }
+    },
+    "devToggle": {
+      "heading": "Geliştirici",
+      "force": "Çevrimdışıyı zorla",
+      "description": "Çevrimdışı çalışma zamanını test etmek için sunucu bağlantısını engeller. Yalnızca geliştirici sürümlerinde.",
+      "on": "Açık",
+      "off": "Kapalı"
+    }
+  },
+  "offlineFallback": {
+    "title": "Nora da çevrimdışı.",
+    "body": "Bu sayfa çevrimdışı için kaydedilmedi — son zamanlarda ziyaret ettiğin sayfalar hâlâ burada.",
+    "backOnlineTitle": "Nora bağlantıyı buldu!",
+    "backOnlineBody": "Norish'e yeniden ulaşılabiliyor — bu sayfayı yüklemeyi dene.",
+    "retry": "Tekrar dene",
+    "home": "Norish'i Aç"
+  },
+  "queuedOffline": {
+    "title": "Çevrimdışısın",
+    "description": "Kuyruğa alındı — tekrar çevrimiçi olduğunda Norish bunu otomatik olarak tamamlayacak."
+  },
+  "changedElsewhere": {
+    "title": "Kaydedilmedi: önce başka bir yerden değiştirildi"
+  },
+  "lateAnswer": {
+    "title": "Sunucu geç yanıt verdi: ama yine de işlendi."
+  },
+  "storageUnavailable": {
+    "title": "Depolama kullanılamıyor",
+    "description": "Norish bu iPhone'un anahtarlığını okuyamadı.",
+    "badgeLabel": "Depolama kullanılamıyor. Tekrar denemek için dokun."
+  },
+  "aiKeyRejected": {
+    "title": "Bir AI anahtarı çalışmayı durdurdu",
+    "description": "Sağlayıcı, {since} tarihinden beri {blocks} için API anahtarını reddediyor. Bu AI özelliklerini tekrar çalıştırmak için yeni bir anahtar kaydet.",
+    "openSettings": "Ayarları aç"
+  },
+  "household": {
+    "adminTransferred": "Yöneticilik {name} kişisine devredildi",
+    "unknownMember": "Bilinmiyor",
+    "removedTitle": "Haneden çıkarıldın",
+    "removedDescription": "Bir yönetici seni haneden çıkardı.",
+    "renameRefused": "Hane yeniden adlandırılmadı.",
+    "joinRefused": {
+      "invalidCode": "Bu katılım kodu geçerli değil.",
+      "expired": "Bu katılım kodunun süresi doldu. Yenisini iste.",
+      "alreadyMember": "Zaten bu hanedesin.",
+      "shared": "Başka bir haneye katılmak için önce bu hanenden ayrıl.",
+      "busy": "Bu hanede o sırada bir değişiklik yapılıyordu. Tekrar dene.",
+      "tooManyTries": "Çok fazla katılım kodu denendi. Daha sonra tekrar dene."
+    },
+    "shares": {
+      "accepted": "Paylaşım kabul edildi",
+      "refused": {
+        "gone": "Bu davet artık çalışmıyor.",
+        "used": "Bu davet zaten kullanılmış.",
+        "expired": "Bu davetin süresi dolmuş.",
+        "own": "Bu davet bu haneye ait.",
+        "already": "Bu hane seninle zaten paylaşım yapıyor.",
+        "notAdmin": "Yalnızca hane yöneticisi kabul edebilir."
+      },
+      "failed": {
+        "create": "Paylaşım oluşturulamadı.",
+        "invite": "Yeni bir davet bağlantısı oluşturulamadı.",
+        "change": "Paylaşım değiştirilemedi.",
+        "extend": "Paylaşım uzatılamadı.",
+        "end": "Paylaşım sonlandırılamadı.",
+        "accept": "Paylaşım kabul edilemedi."
+      },
+      "what": {
+        "recipes": "Tarifler",
+        "mealPlan": "Yemek planı"
+      },
+      "durations": {
+        "1day": "1 gün",
+        "1week": "1 hafta",
+        "1month": "1 ay",
+        "1year": "1 yıl",
+        "forever": "Süresiz"
+      },
+      "until": "{date, date, medium} tarihine kadar",
+      "hoursLeft": "{hours} sa kaldı",
+      "expired": "Süresi doldu"
+    }
+  },
+  "photos": {
+    "pickFailedTitle": "Fotoğraf seçilemedi",
+    "pickFailedMessage": "Tekrar dene veya başka bir fotoğraf seç.",
+    "cameraDeniedTitle": "Kamera erişimi kapalı",
+    "cameraDeniedMessage": "Fotoğraf çekmek için Ayarlar'dan kamera erişimine izin ver.",
+    "openSettings": "Ayarları aç"
+  },
+  "links": {
+    "openInApp": "Uygulamada aç",
+    "otherServer": "Bu bağlantı başka bir sunucu için.",
+    "offline": "Bu bağlantı için internet bağlantısı gerekiyor"
+  },
+  "completions": {
+    "label": "Tamamlamalar",
+    "fill": "{text} doldur"
+  }
+}

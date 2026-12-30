@@ -1,0 +1,65 @@
+{
+  "userMenu": {
+    "newRecipe": {
+      "title": "Yeni tarif",
+      "description": "Kendi tarifini yaz"
+    },
+    "importUrl": {
+      "title": "URL'den içe aktar",
+      "description": "Bir tarif bağlantısı yapıştır"
+    },
+    "settings": {
+      "title": "Ayarlar",
+      "description": "Hesabını yönet"
+    },
+    "logout": "Çıkış yap",
+    "signOutOffline": "Çevrimdışısın. Tekrar çevrimiçi olduğunda çıkış yap.",
+    "signOutConfirm": {
+      "title": "Senkronize edilmemiş değişiklikler silinsin mi?",
+      "description": "{count, plural, one {Çevrimdışıyken yapılan # değişiklik henüz sunucuya ulaşmadı.} other {Çevrimdışıyken yapılan # değişiklik henüz sunucuya ulaşmadı.}} Çıkış yapmak bu bekleyen işleri kalıcı olarak siler ve hesabının çevrimdışı verilerini bu cihazdan kaldırır."
+    },
+    "version": {
+      "updateAvailable": "v{version} kullanılabilir"
+    }
+  },
+  "accountMenu": {
+    "allSettings": "Tüm ayarlar",
+    "offlineLabel": "{name}, Çevrimdışı"
+  },
+  "theme": {
+    "title": "Tema",
+    "loading": "Yükleniyor…",
+    "light": "Açık mod",
+    "dark": "Koyu mod",
+    "system": "Sistem varsayılanı"
+  },
+  "nav": {
+    "home": "Tarifler",
+    "calendar": "Takvim",
+    "groceries": "Market listesi"
+  },
+  "archiveImporter": {
+    "uploading": "Yükleniyor…",
+    "uploadFile": "Dosya yükle",
+    "dragDrop": "veya sürükleyip bırak",
+    "formats": ".norishrecipes (Norish), .melarecipes (Mela), .paprikarecipes (Paprika), .zip (Mealie/Tandoor/Recipe Keeper)",
+    "dropzoneLabel": "Bir tarif arşiv dosyası yükle",
+    "uploadingFile": "Dosya yükleniyor…",
+    "processing": "İşleniyor: {details}",
+    "complete": "Tamamlandı: {details}",
+    "imported": "{count} içe aktarıldı",
+    "errors": "{count, plural, one {# hata} other {# hata}}",
+    "ofTotal": "{total} içinden {current}",
+    "progressLabel": "İçe aktarma ilerlemesi",
+    "showNotes": "{count, plural, one {# içe aktarma notunu} other {# içe aktarma notunu}} göster",
+    "hideNotes": "{count, plural, one {# içe aktarma notunu} other {# içe aktarma notunu}} gizle",
+    "toasts": {
+      "startTitle": "Tarif içe aktarma başladı",
+      "startDescription": "{count, plural, one {# tarif içe aktarılıyor…} other {# tarif içe aktarılıyor…}}",
+      "tooLargeTitle": "Arşiv çok büyük",
+      "tooLargeDescription": "Bu arşivde çok fazla dosya var ya da içe aktarılamayacak kadar büyük.",
+      "completeTitle": "Tarif içe aktarma tamamlandı",
+      "completeDescription": "{imported, plural, one {# tarif içe aktarıldı} other {# tarif içe aktarıldı}}{notes, plural, =0 {} one {, # notla} other {, # notla}}{errors, plural, =0 {} one {, # hatayla} other {, # hatayla}}"
+    }
+  }
+}

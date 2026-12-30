@@ -1,0 +1,1494 @@
+{
+  "page": {
+    "title": "Ayarlar",
+    "ariaLabel": "Ayarlar sekmeleri"
+  },
+  "tabs": {
+    "account": "Hesap",
+    "household": "Hane",
+    "caldav": "CalDAV",
+    "admin": "Yönetici",
+    "content": "İçerik"
+  },
+  "user": {
+    "signInMethods": {
+      "title": "Giriş yöntemleri",
+      "description": "Hesabını SSO ile bağla.",
+      "password": "Şifre",
+      "addAnother": "Başka bir giriş yöntemi ekle",
+      "addProvider": "{provider} bağla",
+      "added": "{date} tarihinde eklendi",
+      "remove": "Bağlantıyı kes",
+      "unavailable": "Şu anda kullanılamıyor",
+      "changePassword": "Şifreyi değiştir",
+      "currentPassword": "Mevcut şifre",
+      "newPassword": "Yeni şifre",
+      "confirmPassword": "Yeni şifreyi onayla",
+      "signOutOthers": "Diğer oturumları kapat",
+      "passwordChanged": "Şifre değiştirildi.",
+      "errors": {
+        "usedByAnotherAccount": "Bu giriş yöntemi zaten başka bir hesap tarafından kullanılıyor.",
+        "lastMethod": "En az bir giriş yöntemine ihtiyacın var.",
+        "signInAgain": "Bunun bağlantısını kesmek için tekrar giriş yap.",
+        "addFailed": "Bu giriş yöntemi eklenemedi.",
+        "removeFailed": "Bu giriş yönteminin bağlantısı kesilemedi.",
+        "wrongPassword": "Mevcut şifre yanlış.",
+        "changeFailed": "Şifren değiştirilemedi. Lütfen tekrar dene."
+      }
+    },
+    "profile": {
+      "title": "Profil",
+      "nameLabel": "Ad",
+      "namePlaceholder": "Adın",
+      "emailLabel": "E-posta",
+      "avatarHint": "Resmi değiştirmek için profil resmine tıkla",
+      "deleteAvatar": "Profil resmini sil"
+    },
+    "allergies": {
+      "title": "Alerjiler",
+      "description": "Alerjen içeren tarifleri planlarken uyarı almak için gıda alerjilerini ekle.",
+      "placeholder": "Alerjileri yaz (örn. gluten, kuruyemiş, süt ürünleri)..."
+    },
+    "apiKeys": {
+      "title": "API anahtarları",
+      "description": "API anahtarları özel entegrasyonlar, kısayollar ve otomasyonlar oluşturmak için kullanılabilir.",
+      "docsLink": "API belgelerini aç",
+      "keyNameLabel": "Anahtar adı (isteğe bağlı)",
+      "keyNamePlaceholder": "örn. iOS Kısayolu",
+      "createKey": "Anahtar oluştur",
+      "yourKeys": "API anahtarların",
+      "noKeys": "Henüz API anahtarı yok",
+      "tableHeaders": {
+        "name": "AD",
+        "keyPrefix": "ANAHTAR ÖN EKİ",
+        "created": "OLUŞTURULMA",
+        "status": "DURUM",
+        "actions": "İŞLEMLER"
+      },
+      "unnamed": "İsimsiz",
+      "active": "Aktif",
+      "disabled": "Devre dışı",
+      "disableKey": "Anahtarı devre dışı bırak",
+      "enableKey": "Anahtarı etkinleştir",
+      "deleteKey": "Anahtarı sil",
+      "generatedModal": {
+        "title": "API anahtarı oluşturuldu",
+        "warning": "Bu anahtarı şimdi kaydet! Bir daha göremeyeceksin. Yalnızca bir karma (hash) saklıyoruz ve bu anahtarı kurtaramayız.",
+        "hint": "API isteklerinde bu anahtarı <code>x-api-key</code> başlığında kullan.",
+        "confirmButton": "Kaydettim",
+        "copyButton": "Anahtarı kopyala",
+        "copied": "Anahtar kopyalandı"
+      },
+      "deleteModal": {
+        "title": "API anahtarını sil",
+        "message": "Bu API anahtarını silmek istediğinden emin misin? Bunu kullanan uygulamalar erişimlerini anında kaybeder. Bu işlem geri alınamaz.",
+        "confirmButton": "Anahtarı sil"
+      },
+      "createNoAnswer": "Sunucu yanıt vermedi. Anahtar oluşturulmuş olabilir: anahtarlarını kontrol et.",
+      "shownOnce": "Yalnızca bir kez gösterilir"
+    },
+    "archiveImport": {
+      "title": "Tarif arşivi içe aktar",
+      "description": "Norish, Mela, Paprika, Mealie, Tandoor veya Recipe Keeper'dan dışa aktarılmış tarifleri içe aktar."
+    },
+    "archiveExport": {
+      "title": "Tarif arşivini dışa aktar",
+      "description": "Görebildiğin her tarifi indir.",
+      "button": "Dışa aktar"
+    },
+    "siteAuthTokens": {
+      "title": "Site kimlik doğrulama belirteçleri",
+      "description": "Instagram veya Facebook gibi giriş gerektiren sitelerden içe aktarırken gönderilecek başlıklar veya çerezler.",
+      "accountsDescription": "Bir site için birden fazla girişin varsa bir hesap adı ver. Her içe aktarma, rastgele seçilen o sitenin hesaplarından birini kullanır, böylece tek bir giriş tüm içe aktarmaları taşımaz. Hesap adı olmadan bırakılan bir belirteç, o alan adının her içe aktarmasıyla gönderilir.",
+      "domain": "Alan adı",
+      "domainPlaceholder": "örn. instagram.com",
+      "domainNotFull": "instagram.com gibi tam alan adını gir.",
+      "account": "Hesap",
+      "accountPlaceholder": "örn. kullanici_adim (isteğe bağlı)",
+      "accountShared": "Tüm hesaplar",
+      "name": "Ad",
+      "namePlaceholder": "örn. Cookie veya Authorization",
+      "value": "Değer",
+      "valuePlaceholder": "Belirteç veya çerez değeri",
+      "type": "Tür",
+      "typeHeader": "Başlık",
+      "typeCookie": "Çerez",
+      "addButton": "Belirteç ekle",
+      "noTokens": "Henüz site belirteci yok",
+      "tableHeaders": {
+        "domain": "ALAN ADI",
+        "account": "HESAP",
+        "name": "AD",
+        "type": "TÜR",
+        "created": "OLUŞTURULMA",
+        "actions": "İŞLEMLER"
+      },
+      "deleteModal": {
+        "title": "Belirteci sil",
+        "message": "Bu kimlik doğrulama belirtecini silmek istediğinden emin misin? Bu siteden içe aktarmalar çalışmayı durdurabilir.",
+        "confirmButton": "Belirteci sil"
+      },
+      "accountsHelp": "Hesaplar hakkında"
+    },
+    "dangerZone": {
+      "title": "Hesabı sil",
+      "description": "Bu işlem geri alınamaz, sana ait tüm veriler kaldırılacak",
+      "deleteButton": "Hesabımı sil",
+      "deleteModal": {
+        "confirmButton": "Hesabımı sil"
+      }
+    },
+    "preferences": {
+      "title": "Tercihler",
+      "description": "Deneyimini özelleştir.",
+      "deviceKind": {
+        "help": "Tercihler nasıl kaydedilir",
+        "phone": "“{language}”, “{afterPlanning}” ve “{measurements}” hesap başınadır. Geri kalanı cihaz türü başınadır.",
+        "desktop": "“{language}”, “{afterPlanning}” ve “{measurements}” hesap başınadır. Geri kalanı cihaz türü başınadır."
+      },
+      "language": {
+        "title": "Dil",
+        "description": "Tercih ettiğin dili seç"
+      },
+      "hidden": {
+        "title": "Gizlenen öğeler",
+        "description": "Görmek istemediğin arayüz ögelerini gizle",
+        "placeholder": "Hiçbir şey gizli değil",
+        "options": {
+          "provenance": "Köken",
+          "nutrition": "Besin değerleri",
+          "notes": "Notlar",
+          "rating": "Puanlar",
+          "favorites": "Favoriler",
+          "conversion": "Malzeme dönüştürme",
+          "timers": "Tarif zamanlayıcıları",
+          "cookbooks": "Tarif defterleri",
+          "ingredientIcons": "Malzeme simgeleri"
+        }
+      },
+      "todaySection": {
+        "title": "Bugün bölümü",
+        "description": "Kontrol panelindeki Bugün bölümünün davranışı",
+        "options": {
+          "always": "Her zaman görünür",
+          "planned": "Yalnızca planlanan öğünler",
+          "hidden": "Gizli"
+        }
+      },
+      "recipePageColor": {
+        "title": "Tarif sayfası rengi",
+        "description": "Tarif sayfasını dinamik olarak yemek fotoğrafına göre renklendir ya da tema renklerini kullan",
+        "options": {
+          "dish": "Yemek fotoğrafından",
+          "theme": "Sade tema renkleri"
+        }
+      },
+      "unitStyle": {
+        "title": "Birimler",
+        "description": "Birimleri yazıyla mı yoksa g ve yk gibi kısaltmayla mı göster",
+        "options": {
+          "written": "Yazıyla",
+          "abbreviated": "Kısaltılmış"
+        }
+      },
+      "afterPlanning": {
+        "title": "Bir tarif planladıktan sonra",
+        "description": "Bir tarif planladığında ne olacağı",
+        "options": {
+          "nothing": "Hiçbir şey",
+          "openGroceries": "Market listesi panelini aç",
+          "addGroceries": "Malzemeleri market listesine ekle"
+        }
+      },
+      "measurements": {
+        "title": "Ölçüler",
+        "description": "Tarifler için varsayılan ölçü sistemi",
+        "options": {
+          "off": "Dönüştürme",
+          "metric": "Metrik",
+          "us": "ABD",
+          "metricWithAI": "AI ile Metrik",
+          "usWithAI": "AI ile ABD"
+        }
+      }
+    },
+    "shareLinks": {
+      "title": "Paylaşım bağlantıları",
+      "description": "Oluşturduğun her herkese açık bağlantıyı incele ve yönet.",
+      "empty": "Henüz paylaşım bağlantısı yok",
+      "table": {
+        "name": "AD",
+        "kind": "TÜR",
+        "status": "DURUM",
+        "created": "OLUŞTURULMA",
+        "expires": "SONA ERME",
+        "actions": "İŞLEMLER"
+      },
+      "revokeModal": {
+        "title": "Bağlantıyı iptal et",
+        "message": "{name} için bu bağlantı, sen yeniden etkinleştirene kadar çalışmayı durduracak.",
+        "finalMessage": "{name} için bu bağlantı çalışmayı durduracak ve yeniden etkinleştirilemez.",
+        "confirm": "İptal et"
+      },
+      "reactivateModal": {
+        "title": "Bağlantıyı yeniden etkinleştir",
+        "message": "{name} için bu bağlantı tekrar aktif olacak.",
+        "confirm": "Yeniden etkinleştir"
+      },
+      "deleteModal": {
+        "title": "Bağlantıyı sil",
+        "message": "{name} için bu paylaşım bağlantısı silinsin mi? Bu işlem geri alınamaz.",
+        "confirm": "Bağlantıyı sil"
+      },
+      "endedGroup": "Süresi dolan ve iptal edilenler"
+    },
+    "details": {
+      "status": "Durum",
+      "created": "Oluşturulma",
+      "shared": "Paylaşıldı",
+      "lastOpened": "Son açılış"
+    }
+  },
+  "household": {
+    "info": {
+      "yourRole": "Rolün",
+      "admin": "Yönetici",
+      "member": "Üye",
+      "justYou": "Hanen (yalnızca sen)",
+      "members": "Üyeler",
+      "leaveButton": "Haneden ayrıl",
+      "leaveModal": {
+        "title": "Haneden ayrıl",
+        "confirmMessage": "{name} hanesinden ayrılmak istediğinden emin misin?",
+        "goesAndStays": "Tariflerin ve tarif defterlerin, etiketleri ve malzemeleriyle birlikte seninle gelir. Market listesi, kiler, yemek planı ve mağazalar hanede kalır.",
+        "adminWarning": "Yöneticisin. Ayrılmadan önce yöneticilik yetkisini devretmelisin.",
+        "confirmButton": "Haneden ayrıl"
+      },
+      "nameLabel": "Ad",
+      "renameTitle": "Haneyi yeniden adlandır"
+    },
+    "members": {
+      "title": "Üyeler",
+      "tableHeaders": {
+        "name": "AD",
+        "role": "ROL",
+        "actions": "İŞLEMLER"
+      },
+      "you": "Sen",
+      "kickButton": "Çıkar",
+      "makeAdminButton": "Yönetici yap",
+      "kickModal": {
+        "title": "Kullanıcıyı çıkar",
+        "confirmMessage": "{name} kişisini haneden çıkarmak istediğinden emin misin?",
+        "warning": "Tarifleri ve tarif defterleri, etiketleri ve malzemeleriyle birlikte onunla gider. Market listesi, kiler, yemek planı ve mağazalar hanede kalır.",
+        "confirmButton": "Kullanıcıyı çıkar"
+      },
+      "transferModal": {
+        "title": "Yöneticilik yetkisini devret",
+        "confirmMessage": "Yöneticilik yetkisini {name} kişisine devretmek istediğinden emin misin?",
+        "warning": "Sıradan bir üye olacaksın ve artık kullanıcıları çıkaramayacak ya da katılım kodlarını yönetemeyeceksin.",
+        "confirmButton": "Yöneticiliği devret"
+      },
+      "unknown": "Bilinmiyor"
+    },
+    "joinCode": {
+      "title": "Katılım kodu",
+      "shareDescription": "Başkalarını hanene davet etmek için bu kodu paylaş.",
+      "expiresIn": "Süresi doluyor:",
+      "regenerateButton": "Yeniden oluştur",
+      "expired": "Süresi doldu",
+      "countdown": "{minutes}d {seconds}sn",
+      "noCodeDescription": "Aktif katılım kodu yok. Yeni üye davet etmek için bir tane oluştur.",
+      "generateButton": "Katılım kodu oluştur",
+      "copySuccess": "Katılım kodu kopyalandı",
+      "copyFailed": "Katılım kodu kopyalanamadı",
+      "copyButton": "Katılım kodunu kopyala"
+    },
+    "join": {
+      "title": "Haneye katıl",
+      "description": "Var olan bir haneye katılmak için bir katılım kodu gir. Hanen onunla birleştirilir: tariflerin, market listen, kilerin, yemek planın ve mağazaların da beraberinde gelir.",
+      "codeLabel": "Katılım kodu",
+      "codePlaceholder": "6 haneli kod",
+      "submitButton": "Haneye katıl"
+    },
+    "shares": {
+      "given": {
+        "title": "Şununla paylaşıldı",
+        "description": "Tariflerini veya yemek planını görebilen haneler.",
+        "empty": "Hiçbir haneyle paylaşılmıyor"
+      },
+      "received": {
+        "title": "Bizimle paylaşılan",
+        "description": "Tariflerini veya yemek planını görebildiğin haneler."
+      },
+      "share": "Paylaş",
+      "shareWithHousehold": "Bir haneyle paylaş",
+      "inviteLink": "Davet bağlantısı",
+      "since": "{date, date, medium} tarihinden beri",
+      "recipesAndCookbooks": "Tarifler ve tarif defterleri",
+      "everyoneSeesRecipes": "Bu sunucudaki herkes bunları zaten görüyor",
+      "shareLabel": "Paylaş",
+      "sharedLabel": "Paylaşıldı",
+      "sharesLabel": "Paylaşımlar",
+      "theyShare": "Onlar paylaşıyor",
+      "for": "Süre",
+      "ends": "Bitiş",
+      "never": "Hiçbir zaman",
+      "extendFor": "Şu kadar uzat",
+      "linkWorks": "Bağlantı çalışıyor",
+      "onceFor24Hours": "Bir kez, 24 saat için",
+      "newShare": "Yeni paylaşım",
+      "createInvite": "Davet oluştur",
+      "newInviteLink": "Yeni davet bağlantısı",
+      "save": "Kaydet",
+      "extend": "Uzat",
+      "change": "Değiştir",
+      "endShare": "Paylaşımı sonlandır",
+      "endModal": {
+        "givenTitle": "{name} ile paylaşım sonlandırılsın mı?",
+        "givenMessage": "Erişimlerini hemen kaybederler. Kaydettikleri kopyalar kendilerinde kalır.",
+        "receivedTitle": "{name} tarafındaki paylaşım sonlandırılsın mı?",
+        "receivedMessage": "Erişimini hemen kaybedersin. Kaydettiğin kopyalar sende kalır.",
+        "inviteTitle": "Bu davet sonlandırılsın mı?",
+        "inviteMessage": "Bağlantısı çalışmayı durdurur.",
+        "confirm": "Paylaşımı sonlandır"
+      },
+      "invite": {
+        "title": "Hane paylaşımı",
+        "wantsToShare": "{name} ile paylaşmak istiyor",
+        "forUntil": "{duration}, {date} tarihine kadar",
+        "onlyAdmin": "Yalnızca hane yöneticisi {name} kabul edebilir.",
+        "onlyAdminUnnamed": "Yalnızca hane yöneticisi kabul edebilir.",
+        "accept": "Kabul et",
+        "decline": "Reddet"
+      }
+    }
+  },
+  "caldav": {
+    "setup": {
+      "title": "CalDAV senkronizasyonunu kur",
+      "description": "Yemek planlarını otomatik olarak senkronize etmek için CalDAV uyumlu takvimini bağla",
+      "gettingStarted": "CalDAV ile başlarken",
+      "providerDescription": "CalDAV uyumlu bir takvim hizmetine ihtiyacın olacak. Popüler sağlayıcılar arasında şunlar var:",
+      "serverUrlLabel": "Sunucu URL'si",
+      "serverUrlDescription": "CalDAV sunucunun temel URL'si (örn. https://dav.ornek.com)",
+      "serverUrlPlaceholder": "https://dav.ornek.com",
+      "usernameLabel": "Kullanıcı adı",
+      "usernamePlaceholder": "kullaniciadi",
+      "passwordLabel": "Şifre",
+      "passwordPlaceholder": "Şifreyi gir",
+      "calendarLabel": "Takvim",
+      "calendarPlaceholder": "Bir takvim seç",
+      "calendarPlaceholderDisabled": "Önce bağlantıyı test et",
+      "calendarDescription": "Yemek planlarının hangi takvimle senkronize edileceğini seç",
+      "calendarDescriptionDisabled": "Mevcut takvimleri yüklemek için bağlantıyı test et",
+      "timeFormat": "Biçim: SS:DD-SS:DD",
+      "timeFormatError": "Biçim SS:DD-SS:DD olmalıdır",
+      "breakfastTime": "Kahvaltı saati",
+      "lunchTime": "Öğle yemeği saati",
+      "dinnerTime": "Akşam yemeği saati",
+      "snackTime": "Atıştırmalık saati",
+      "untrustedCertificate": {
+        "title": "Güvenilmeyen sertifika",
+        "description": "{name} için hiçbir genel sertifika yetkilisi kefil olmuyor. Yalnızca bu senin kendi sunucunsa güven.",
+        "fingerprint": "SHA-256 parmak izi",
+        "trust": "Güven"
+      }
+    },
+    "config": {
+      "title": "CalDAV yapılandırması",
+      "editTitle": "CalDAV yapılandırmasını düzenle",
+      "serverUrl": "Sunucu URL'si",
+      "enabled": "Etkin",
+      "disabled": "Devre dışı",
+      "editButton": "Düzenle",
+      "deleteButton": "Sil",
+      "advancedSettings": "Gelişmiş ayarlar",
+      "timezone": "Saat dilimi: {timezone}",
+      "connectionStatus": {
+        "connected": "Bağlı",
+        "checking": "Kontrol ediliyor...",
+        "disconnected": "Bağlantı kesildi"
+      }
+    },
+    "deleteModal": {
+      "title": "CalDAV yapılandırmasını sil",
+      "confirmMessage": "CalDAV yapılandırmanı silmek istediğinden emin misin?",
+      "deleteEventsLabel": "Senkronize edilen etkinlikleri sil",
+      "deleteEventsDescription": "CalDAV takviminde oluşturulan tüm etkinlikleri kaldır",
+      "confirmButton": "Sil"
+    },
+    "syncStatus": {
+      "title": "Senkronizasyon durumu",
+      "syncNow": "Şimdi senkronize et",
+      "clearFilter": "Filtreyi temizle",
+      "clickToFilter": "Filtrelemek için bir rozete tıkla",
+      "showingItems": "{total} öğeden {start}-{end} gösteriliyor",
+      "tableHeaders": {
+        "item": "ÖĞE",
+        "type": "TÜR",
+        "date": "TARİH",
+        "meal": "ÖĞÜN",
+        "status": "DURUM",
+        "lastSync": "SON SENKRONİZASYON",
+        "error": "HATA"
+      },
+      "statuses": {
+        "synced": "Senkronize edildi",
+        "pending": "Bekliyor",
+        "failed": "Başarısız",
+        "removed": "Kaldırıldı"
+      },
+      "emptyFiltered": "Bu durumda öğe yok",
+      "emptyDefault": "Senkronizasyon kaydı bulunamadı",
+      "errorDetails": "Hata ayrıntıları",
+      "pagination": "Sayfa {current} / {total}",
+      "paginationLabel": "Senkronizasyon durumu sayfaları"
+    }
+  },
+  "ingredients": {
+    "title": "Malzemeler",
+    "sheetTitle": "Malzeme",
+    "loadFailed": "Bu malzeme yüklenemedi",
+    "loadOffline": "Bu malzeme için internet bağlantısı gerekiyor",
+    "search": "Malzeme ara",
+    "searchMatch": "Eşleşme",
+    "searchIn": "Şurada ara",
+    "searchMatches": {
+      "contains": "İçerir",
+      "exact": "Tam"
+    },
+    "searchFields": {
+      "name": "Ad",
+      "translations": "Çeviriler",
+      "parent": "Üst öğe"
+    },
+    "flaggedOnly": "Yalnızca işaretlenenler",
+    "flagged": "İşaretlendi",
+    "flagReasons": {
+      "unknown": "Norish bunun kendi başına bir gıda olup olmadığından emin değildi.",
+      "unknown-food": "Bilinen hiçbir gıda bu adla bir kelime paylaşmıyor, bu yüzden AI'ya sorulmadı.",
+      "ai-unsure": "AI'ya bunun bilinen bir gıda olup olmadığı soruldu ve emin olamadı.",
+      "food-gone": "AI bunu, ad eklenmeden önce birleştirilip kaldırılmış bir gıdayla eşleştirdi.",
+      "upgrade": "Bilinen bir gıdayla eşleştirilemedi.",
+      "seed-ambiguous": "Katalogda bunun olabileceği birkaç gıda listeleniyor.",
+      "ai-junk": "AI bunun bir mutfak aleti ya da bir tarif satırının parçası gibi gıda olmadığını düşündü."
+    },
+    "emptyFlagged": "İşaretlenen bir şey yok",
+    "rename": "Yeniden adlandır",
+    "delete": "Sil",
+    "deleteTitle": "{name} silinsin mi?",
+    "deleteConfirm": "Çevirileri ve hanenin Norish'e öğrettiği şeyler de onunla birlikte gider.",
+    "deleteTouches": {
+      "recipeLines": "{count, plural, one {# tarif satırı metnini onsuz koruyor} other {# tarif satırı metnini onsuz koruyor}}",
+      "groceries": "{count, plural, one {# market öğesi metnini onsuz koruyor} other {# market öğesi metnini onsuz koruyor}}",
+      "pantry": "{count, plural, one {# kiler öğesi kaldırılıyor} other {# kiler öğesi kaldırılıyor}}"
+    },
+    "markDistinct": "Ayrı olarak işaretle",
+    "summary": "{spellings, plural, one {# yazım} other {# yazım}}{kinds, plural, =0 {} one {, # tür} other {, # tür}}{parent, select, none {} other {, üst öğe: {parent}}}",
+    "addAlias": "Bir yazım ekle",
+    "removeAlias": "{alias} kaldır",
+    "mergeInto": "Şununla birleştir…",
+    "merge": "Birleştir",
+    "mergedToast": "{name} artık {into} için bir çeviri. Geri almak için {into} öğesini aç ve {name} öğesini dışarı taşı.",
+    "mergeTitle": "{name} kaybolur ve seçtiğin malzemenin bir çevirisi haline gelir.",
+    "moveTo": "Şuraya taşı",
+    "move": "Taşı",
+    "moveAlias": "{alias} taşı",
+    "moveTitle": "{alias} öğesini başka bir malzemeye taşı.",
+    "newIngredient": "Bunu temel bir malzeme yap",
+    "pickIngredient": "Bir malzeme ara",
+    "pickerHint": "Katalogda aramak için yaz",
+    "pickerSearching": "Aranıyor…",
+    "pickerEmpty": "Malzeme bulunamadı",
+    "setParent": "Üst öğe belirle…",
+    "parentTitle": "{name} öğesinin hangi gıdanın bir türü olduğunu seç.",
+    "clearParent": "Üst öğeyi kaldır",
+    "nameSection": "Ad",
+    "parentSection": "Üst öğe",
+    "spellingsSection": "Yazımlar",
+    "shownAs": "Sana {name} olarak gösteriliyor",
+    "changeParent": "Üst öğeyi değiştir…",
+    "spellingsCount": "{count, plural, one {# yazım} other {# yazım}}",
+    "dataSources": {
+      "title": "Veri kaynakları",
+      "notice": "Malzeme kataloğu, <odbl>Açık Veritabanı Lisansı (ODbL)</odbl> altında sunulan <off>Open Food Facts</off> malzeme taksonomisinden türetilmiştir. Norish'in bundan oluşturduğu katalog aynı lisans altında sunulur.",
+      "nutritionNotice": "100 g başına besin değerleri, Open Food Facts'in her gıdaya verdiği kodlar aracılığıyla birleştirilen <ciqual>CIQUAL 2025</ciqual> ve CALNUT (ANSES), <usda>USDA FoodData Central</usda> ve <cofid>CoFID</cofid>'den gelir. Bir hanenin düzeltmeleri veri kümelerinin değil, kendi değerleridir.",
+      "download": "Malzeme kataloğunu indir (JSON)",
+      "downloadOffline": "Kataloğu çevrimiçiyken indirebilirsin.",
+      "downloadFailed": "Katalog indirilemedi."
+    },
+    "nutrition": {
+      "section": "Besin Değerleri",
+      "per100g": "100 g başına",
+      "calories": "Kalori",
+      "fat": "Yağ",
+      "carbs": "Karbonhidrat",
+      "protein": "Protein",
+      "kcal": "{value} kcal",
+      "grams": "{value} g",
+      "spoonGrams": {
+        "teaspoon": "bir çay kaşığı {value} g",
+        "tablespoon": "bir yemek kaşığı {value} g",
+        "cup": "bir su bardağı {value} g",
+        "hundredMl": "100 ml başına {value} g"
+      },
+      "none": "Norish'in bu gıda için henüz besin değeri yok. Eklemek için düzelt.",
+      "noNumbers": "100 g başına henüz sayı yok.",
+      "borrowed": "{name} öğesinden: {source}",
+      "source": {
+        "code": "{food} · {dataset}",
+        "fix": "{food} · {dataset}, Norish tarafından seçildi",
+        "name": "{food} · {dataset}, ada göre eşleştirildi",
+        "householdFood": "{food} · {dataset}, hanenin seçimi",
+        "household": "Hanenin kendi değerleri",
+        "taxonomy": "Open Food Facts",
+        "ai": "AI tarafından tahmin edildi"
+      },
+      "correct": "Düzelt",
+      "correctTitle": "{name} öğesini düzelt",
+      "facts": {
+        "numbers": "100 g başına",
+        "pieceWeight": "Bir adet"
+      },
+      "useSources": "Düzeltme yok",
+      "pickFood": "Bir veri kümesi gıdası",
+      "typeLabel": "Bir etiketten",
+      "label": {
+        "calories": "Kalori (kcal)",
+        "fat": "Yağ (g)",
+        "carbs": "Karbonhidrat (g)",
+        "protein": "Protein (g)",
+        "pieceGrams": "Bir adedin ağırlığı (g)",
+        "spoonGrams": {
+          "teaspoon": "Bir çay kaşığının ağırlığı (g)",
+          "tablespoon": "Bir yemek kaşığının ağırlığı (g)",
+          "cup": "Bir su bardağının ağırlığı (g)",
+          "hundredMl": "100 ml'nin ağırlığı (g)"
+        }
+      },
+      "overHundred": "Yağ, karbonhidrat ve protein 100 g başına en fazla 100 g olabilir.",
+      "searchFood": "Veri kümelerinde ara, örn. yarım yağlı süt",
+      "foodHint": "Gıdanın adından birkaç kelime yaz",
+      "searchingFoods": "Aranıyor…",
+      "noFoods": "Bu kelimelerin hepsini içeren bir veri kümesi gıdası yok.",
+      "remove": "Düzeltmemizi kaldır",
+      "saved": "Düzeltme kaydedildi",
+      "removed": "Veri kümelerinin değerlerine dönüldü",
+      "errors": {
+        "title": "Düzeltme kaydedilemedi",
+        "unknown-food": "Bu veri kümesi gıdası artık Norish'te yok.",
+        "empty": "Üç değerden en az birini düzelt.",
+        "not-found": "Bu gıda artık yok.",
+        "unknown": "Bir şeyler ters gitti. Tekrar dene."
+      },
+      "onePieceLabel": "Bir adet",
+      "spoon": {
+        "teaspoon": "Bir çay kaşığı",
+        "tablespoon": "Bir yemek kaşığı",
+        "cup": "Bir su bardağı",
+        "hundredMl": "100 ml"
+      },
+      "spoonAsk": "Ağırlığını ekle",
+      "summary": "100 g başına {value} kcal",
+      "summaryNone": "Henüz besin değeri yok",
+      "current": "Şu an {value} · {source}",
+      "currentNone": "Norish'in bunun için henüz bir şeyi yok"
+    },
+    "errors": {
+      "title": "Malzeme değiştirilemedi",
+      "forbidden": "Bu malzemeyi düzenleme iznin yok",
+      "not-found": "Bu malzeme artık yok",
+      "name-taken": "Bu ada sahip başka bir malzeme zaten var",
+      "spelling-taken": "Bu çeviri zaten başka bir malzemeye ait",
+      "last-alias": "Bir malzeme en az bir çeviri tutar",
+      "same-ingredient": "Bir malzeme kendisiyle birleştirilemez",
+      "cycle": "Bir malzeme kendisinin bir türü olamaz",
+      "empty": "Bir ad gir",
+      "unknown": "Bir şeyler ters gitti. Tekrar dene."
+    },
+    "uses": {
+      "show": "Nerede kullanıldığını göster",
+      "title": "{name} nerede kullanılıyor",
+      "recipes": "Tarifler",
+      "groceries": "Market listesi",
+      "done": "tamamlandı",
+      "repeats": "tekrarlar",
+      "pantry": "Kilerde tutuluyor",
+      "none": "Artık bunu kullanan bir şey yok"
+    },
+    "keepAlias": "{alias} öğesini koru",
+    "junkTitle": "{alias} gıda değil olarak işaretlensin mi?",
+    "junkBody": "Bu çeviriye sahip başka bir malzeme yok. Yeni tarifler, gıda değil olarak işaretlenen metni atlar.",
+    "junkRemove": "Yalnızca kaldır",
+    "junkMark": "Gıda değil",
+    "expandKinds": "{name} türlerini göster",
+    "collapseKinds": "{name} türlerini gizle",
+    "layoutSection": "Düzen",
+    "asTree": "Hiyerarşik görünüm",
+    "showOnly": "Yalnızca şunu göster",
+    "standaloneOnly": "Üst öğesi veya türü olmayanlar",
+    "changedByAI": {
+      "title": "AI tarafından değiştirildi",
+      "open": "{count, plural, =0 {AI tarafından değiştirildi} other {AI tarafından değiştirildi · # kontrol edilecek}}",
+      "openCompact": "{count, plural, =0 {AI tarafından değiştirildi} other {# kontrol edilecek}}",
+      "unsure": "Emin değil",
+      "sure": "Değiştirildi",
+      "empty": "AI geçen ay hiçbir şey değiştirmedi.",
+      "keep": "Koru",
+      "undo": "Geri al",
+      "keepAll": "Tümünü koru",
+      "undoAll": "Tümünü geri al",
+      "clear": "Temizle",
+      "merge": "{from} öğesini onunla birleştirdi",
+      "parent": "{of} altına dosyalandı",
+      "parentDropped": "Artık {of} altında değil",
+      "plainName": "{from} öğesinden yeniden adlandırıldı",
+      "notAFood": "Gıda değil olarak silindi. Tarif satırları ve market öğeleri metinlerini korur.",
+      "spellingRemoved": "{from} çevirisi kaldırıldı",
+      "spellingMoved": "{from} çevirisi {of} öğesine taşındı",
+      "toCheck": "{count, plural, other {# kontrol edilecek}}"
+    },
+    "icon": {
+      "change": "Simgeyi değiştir",
+      "upload": "Bir resim yükle",
+      "remove": "Simgeyi kaldır",
+      "failed": "Bu resim bir simgeye dönüştürülemedi.",
+      "generate": "AI ile oluştur",
+      "generateFailed": "Simge oluşturulamadı."
+    },
+    "keepDistinct": "Ayrı tut",
+    "offline": "Bu malzemeyi çevrimiçiyken değiştirebilirsin."
+  },
+  "admin": {
+    "shareLinks": {
+      "title": "Paylaşım bağlantısı denetimi",
+      "description": "Sunucu genelindeki herkese açık bağlantıları incele ve yaşam döngülerini denetle.",
+      "empty": "Paylaşım bağlantısı bulunamadı.",
+      "inactive": "Etkin değil",
+      "table": {
+        "name": "AD",
+        "kind": "TÜR",
+        "owner": "SAHİP",
+        "status": "DURUM",
+        "created": "OLUŞTURULMA",
+        "expires": "SONA ERME",
+        "actions": "İŞLEMLER"
+      },
+      "revokeModal": {
+        "title": "Bağlantıyı iptal et",
+        "message": "{name} için bu bağlantı, yeniden etkinleştirilene kadar çalışmayı durduracak.",
+        "finalMessage": "{name} için bu bağlantı çalışmayı durduracak ve yeniden etkinleştirilemez.",
+        "confirm": "İptal et"
+      },
+      "reactivateModal": {
+        "title": "Bağlantıyı yeniden etkinleştir",
+        "message": "{name} için bu bağlantı tekrar aktif olacak.",
+        "confirm": "Yeniden etkinleştir"
+      },
+      "deleteModal": {
+        "title": "Bağlantıyı sil",
+        "message": "{name} için bu paylaşım bağlantısı silinsin mi? Bu işlem geri alınamaz.",
+        "confirm": "Bağlantıyı sil"
+      }
+    },
+    "general": {
+      "title": "Genel",
+      "allowRegistration": "Yeni kullanıcı kaydına izin ver",
+      "registrationDescription": "Devre dışı bırakıldığında yalnızca mevcut kullanıcılar giriş yapabilir",
+      "locales": "Etkin diller",
+      "localesDescription": "Kullanıcıların seçebileceği dilleri belirle",
+      "defaultLocale": "Varsayılan dil",
+      "defaultLocaleDescription": "Yeni kullanıcılar için ve yedek olarak kullanılan dil",
+      "atLeastOneLocale": "En az bir dil etkin olmalıdır"
+    },
+    "users": {
+      "title": "Kullanıcılar",
+      "description": "Bu sunucuda hesabı olan herkesi yönet.",
+      "table": {
+        "user": "Kullanıcı",
+        "role": "Rol",
+        "household": "Hane",
+        "joined": "Katılım",
+        "actions": "İşlemler"
+      },
+      "roles": {
+        "owner": "Sahip",
+        "admin": "Yönetici"
+      },
+      "loading": "Kullanıcılar yükleniyor…",
+      "empty": "Henüz kullanıcı yok.",
+      "loadFailed": "Kullanıcı listesi yüklenemedi.",
+      "actions": {
+        "makeAdmin": "Yönetici yap",
+        "revokeAdmin": "Yöneticilik erişimini kaldır",
+        "delete": "Kullanıcıyı sil"
+      },
+      "deleteTitle": "{name} silinsin mi?",
+      "deleteConfirm": "Bu, kullanıcının hesabını kalıcı olarak siler ve onu hanesinden çıkarır. Bu işlem geri alınamaz.",
+      "countSummary": "Toplam {count, plural, one {# kullanıcı} other {# kullanıcı}}"
+    },
+    "registration": {
+      "title": "Kayıt",
+      "allowRegistration": "Yeni kullanıcı kaydına izin ver",
+      "description": "Devre dışı bırakıldığında yalnızca mevcut kullanıcılar giriş yapabilir"
+    },
+    "permissions": {
+      "title": "İzinler",
+      "description": "Bir hanenin dışından kimlerin onun tariflerini ve tarif defterlerini görebileceği ve değiştirebileceği. Sunucu yöneticileri de aynı kurallara uyar.",
+      "recipes": "Tarifler",
+      "viewRecipes": "Tarifleri görüntüle",
+      "viewDescription": "Kontrol panelinde tarifleri kim görebilir",
+      "editRecipes": "Tarifleri düzenle",
+      "editDescription": "Tarif ayrıntılarını kim değiştirebilir",
+      "deleteRecipes": "Tarifleri sil",
+      "deleteDescription": "Tarifleri kim kaldırabilir",
+      "levels": {
+        "everyone": "Herkes",
+        "everyoneDescription": "Kimliği doğrulanmış tüm kullanıcılar",
+        "household": "Hane",
+        "householdDescription": "Tarif sahibi ve hane üyeleri"
+      },
+      "note": "Market listesi ve takvim öğeleri her zaman hane kurallarını izler: hane üyeleri birbirlerinin öğelerini düzenleyebilir veya silebilir."
+    },
+    "system": {
+      "title": "Sistem ayarları",
+      "cleanup": {
+        "label": "Temizlik ayı",
+        "description": "Bu kadar aydan daha eski planlanmış öğünleri sil"
+      },
+      "server": {
+        "restartLabel": "Sunucuyu yeniden başlat",
+        "restartDescription": "Yeniden başlatma gerektiren yapılandırma değişikliklerini uygula",
+        "restartButton": "Sunucuyu yeniden başlat"
+      },
+      "masterKey": {
+        "label": "Ana anahtarı değiştir",
+        "description": "Her şeyi yeni bir anahtar altında şifrele ve eskisini emekliye ayır",
+        "button": "Ana anahtarı değiştir",
+        "pinned": "<code>MASTER_KEY</code> ayarlı, bu yüzden değişikliği orada yap: mevcut anahtarı <code>MASTER_KEY_PREVIOUS</code> olarak taşı, yeni bir <code>MASTER_KEY</code> belirle ve yeniden başlat."
+      }
+    },
+    "restart": {
+      "title": "Sunucuyu yeniden başlat",
+      "confirmMessage": "Sunucuyu yeniden başlatmak istediğinden emin misin?",
+      "importantTitle": "Önemli:",
+      "warning1": "Tüm etkin bağlantılar kesilecek",
+      "warning2": "Sunucu birkaç saniye kullanılamayacak",
+      "warning3": "Dağıtımında <code>restart: always</code> yapılandırıldığından emin ol, yoksa sunucu otomatik olarak tekrar çevrimiçi olmaz",
+      "confirmButton": "Yeniden başlat"
+    },
+    "rotateMasterKey": {
+      "title": "Ana anahtarı değiştir",
+      "confirmMessage": "Sunucu yeni bir ana anahtar yazar ve yeniden başlar. Başlarken her şeyi yeni anahtar altında şifreler.",
+      "sessions": "Seninki de dahil her oturum sona erer, böylece herkes tekrar giriş yapar",
+      "shareLinks": "0.28'den önce yapılan paylaşım bağlantıları çalışmayı durdurur ve yalnızca silinebilir",
+      "confirmButton": "Değiştir"
+    },
+    "authProviders": {
+      "title": "Kimlik doğrulama sağlayıcıları",
+      "requiresRestart": "Yeniden başlatma gerektirir",
+      "description": "İnsanların nasıl giriş yapacağını yapılandır.",
+      "passwordAuth": {
+        "title": "E-posta ve şifre",
+        "description": "Kullanıcıların e-posta ve şifreyle giriş yapmasına izin ver"
+      },
+      "oauthDescription": "SSO kimlik doğrulaması için OAuth sağlayıcılarını yapılandır.",
+      "oidc": {
+        "title": "OIDC sağlayıcısı",
+        "subtitle": "Genel OpenID Connect",
+        "fields": {
+          "name": "Sağlayıcı adı",
+          "namePlaceholder": "örn. Authentik, Keycloak",
+          "issuer": "Veren URL'si",
+          "issuerPlaceholder": "https://senin-idp-adresin.com",
+          "clientId": "İstemci Kimliği",
+          "clientSecret": "İstemci gizli anahtarı",
+          "wellknown": "Well-known URL (isteğe bağlı)",
+          "wellknownPlaceholder": "Ayarlanmazsa verenden otomatik türetilir"
+        },
+        "claimMapping": {
+          "title": "İddia eşleme",
+          "description": "Sağlayıcının grup iddialarından yöneticilik hakları ve haneler ata.",
+          "securityWarning": "Uyarı: İddia eşlemeyi etkinleştirmek, kimlik sağlayıcının yöneticilik yetkilerini ve hane üyeliğini kontrol etmesine izin verir. Yalnızca OIDC sağlayıcına tamamen güveniyorsan ve grup iddialarını doğru yapılandırdıysan bunu etkinleştir.",
+          "scopes": "Ek kapsamlar",
+          "scopesPlaceholder": "groups, roles",
+          "scopesDescription": "İstenecek ek OAuth kapsamlarının virgülle ayrılmış listesi (örn. Keycloak için groups)",
+          "groupsClaim": "Gruplar iddiası",
+          "groupsClaimDescription": "Kullanıcı gruplarını/rollerini içeren iddianın adı",
+          "adminGroup": "Yönetici grubu",
+          "adminGroupDescription": "Sunucu yöneticisi rolü veren grup adı (büyük/küçük harf duyarsız)",
+          "householdPrefix": "Hane ön eki",
+          "householdPrefixDescription": "Hane grup adları için ön ek (örn. norish_household_family => 'family' hanesi)"
+        }
+      },
+      "github": {
+        "title": "GitHub",
+        "subtitle": "GitHub OAuth",
+        "fields": {
+          "clientId": "İstemci Kimliği",
+          "clientSecret": "İstemci gizli anahtarı"
+        }
+      },
+      "google": {
+        "title": "Google",
+        "subtitle": "Google OAuth",
+        "fields": {
+          "clientId": "İstemci Kimliği",
+          "clientIdPlaceholder": "*.apps.googleusercontent.com",
+          "clientSecret": "İstemci gizli anahtarı"
+        }
+      },
+      "form": {
+        "testSuccess": "Bağlantı başarılı",
+        "removeTitle": "{provider} kaldır",
+        "removeConfirm": "Bu sağlayıcıyı kaldırmak istediğinden emin misin?"
+      },
+      "envBadge": {
+        "db": "Veritabanı tarafından yönetiliyor",
+        "env": "Ortam değişkeni tarafından yönetiliyor"
+      }
+    },
+    "contentDetection": {
+      "title": "İçerik tespiti",
+      "description": "Tariflerin web sayfalarından nasıl tespit edilip ayrıştırılacağını yapılandır.",
+      "contentIndicators": {
+        "title": "İçerik göstergeleri",
+        "subtitle": "Tarif sayfalarını tanımlayan anahtar kelimeler",
+        "description": "Şema göstergeleri yapılandırılmış tarif verisini (JSON-LD, microdata) tespit eder. İçerik göstergeleri, bir sayfanın tarif içerdiğini öneren anahtar kelimelerdir.",
+        "timersEnabled": {
+          "title": "Tarif zamanlayıcılarını etkinleştir",
+          "description": "Tariflerdeki etkileşimli zamanlayıcıları tespit et ve göster"
+        }
+      },
+      "units": {
+        "title": "Ölçü birimleri",
+        "subtitle": "Ayrıştırma için ölçü birimi tanımları",
+        "description": "Ölçü birimlerini kısa biçimi, çoğulu ve alternatif yazımlarıyla tanımla. Malzeme miktarları ayrıştırılırken kullanılır."
+      },
+      "ingredientWords": {
+        "title": "Malzeme kelimeleri",
+        "subtitle": "Dile göre malzeme adlarının okunduğu kelimeler",
+        "description": "Norish'in malzeme adlarını eşleştirirken atladığı kelimeler, \"doğranmış\", \"büyük\" ya da \"soğanlar\"daki \"lar\" gibi."
+      },
+      "recurrence": {
+        "title": "Tekrarlama kalıpları",
+        "subtitle": "Tekrarlanan öğeler için doğal dil kalıpları",
+        "description": "Bir market öğesini \"her hafta\" ya da \"om de dag\" gibi tekrarlatan, dile göre kelimeler."
+      },
+      "timerKeywords": {
+        "title": "Zamanlayıcı anahtar kelimeleri",
+        "subtitle": "Zamanlayıcı tespiti için zaman birimi anahtar kelimeleri",
+        "description": "Tarif talimatlarında zamanlayıcıları tespit etmek için kullanılan anahtar kelimeleri yapılandır. Birden fazla dili destekler.",
+        "enableToggle": "Zamanlayıcı tespitini etkinleştir",
+        "keywordRequired": "Saat, dakika veya saniye için en az bir anahtar kelime gerekir",
+        "hoursLabel": "Saat anahtar kelimeleri",
+        "hoursPlaceholder": "saat, sa, saatler",
+        "hoursHelp": "Saat için anahtar kelimeler (örn. saat, hour, stunde, heure)",
+        "minutesLabel": "Dakika anahtar kelimeleri",
+        "minutesPlaceholder": "dakika, dk, dakikalar",
+        "minutesHelp": "Dakika için anahtar kelimeler (örn. dakika, minute, minuten)",
+        "secondsLabel": "Saniye anahtar kelimeleri",
+        "secondsPlaceholder": "saniye, sn, saniyeler",
+        "secondsHelp": "Saniye için anahtar kelimeler (örn. saniye, second, sekunde)",
+        "unsavedChanges": "Kaydedilmemiş değişiklikler"
+      }
+    },
+    "aiProcessing": {
+      "title": "AI ve işleme",
+      "description": "Tarif çıkarma ve video işleme için AI destekli özellikleri yapılandır.",
+      "aiConfig": {
+        "title": "AI yapılandırması",
+        "subtitle": "Tarif ayrıştırma ve çıkarma"
+      },
+      "video": {
+        "title": "Video işleme",
+        "subtitle": "Sosyal medya video çıkarma ve transkripsiyon"
+      },
+      "imageGeneration": {
+        "title": "Görsel oluşturma",
+        "subtitle": "Görseli olmayan tarifler için yemeğin resmini çiz"
+      },
+      "decisionModel": {
+        "title": "Karar modeli",
+        "subtitle": "Kapalı sorulara hızlı, ucuz yanıtlar"
+      },
+      "prompts": {
+        "title": "Promptlar",
+        "subtitle": "Tarif işleme için AI talimatlarını özelleştir"
+      },
+      "bulkEnrichment": {
+        "title": "Toplu zenginleştirme",
+        "subtitle": "Her tarifte etkin zenginleştirmeyi çalıştır",
+        "description": "Etkin tüm zenginleştirmeleri kuyruğa al",
+        "button": "Zenginleştir",
+        "confirmTitle": "Zenginleştirme tüm tariflerde çalıştırılsın mı?",
+        "confirmMessage": "Bu, bu sunucudaki her tarif için AI işini kuyruğa alır. Otomatik anahtarı etkin olan her zenginleştirme türü, veri eksik olan her yerde çalışır.",
+        "replaceExisting": "Mevcut veriyi üzerine yaz",
+        "replaceExistingDescription": "Bir tarifin zaten sahip olduğu durumlarda bile kategorileri, besin değerlerini, kökeni ve adım malzemelerini yeniden yap. Etiketler ve alerji göstergeleri yalnızca eklenir.",
+        "replaceWarning": "Bu işlem geri alınamaz. Elle girdiğin veri de değiştirilir, elle bağladığın adım malzemeleri dahil: hangi değerlerin AI'dan geldiği kaydedilmez.",
+        "costWarning": "Bu maliyetli bir işlem olabilir: çok sayıda tarifte uzun sürebilir ve ücretli bir AI sağlayıcısında önemli miktarda kredi kullanabilir.",
+        "confirmButton": "Çalıştır",
+        "confirmButtonReplace": "Değiştir",
+        "started": "Arka planda başlatıldı. İş izleyici ilerlemesini gösterir.",
+        "aiDisabled": "Bu sunucuda AI devre dışı. Önce AI'yı etkinleştir.",
+        "error": "Toplu zenginleştirme başlatılamadı",
+        "imageCount": "{count, plural, =0 {Bu tarama hiç görsel oluşturmayacak.} one {Bu tarama # görsel oluşturacak.} other {Bu tarama # görsel oluşturacak.}}"
+      },
+      "ingredientCatalogue": {
+        "title": "Malzeme kataloğu",
+        "subtitle": "AI'nın yeni malzemelere ne yaptığı",
+        "automatic": "Yeni malzemeler için otomatik",
+        "automaticDescription": "Kataloğa bir malzeme eklendiğinde AI'nın ne yaptığı.",
+        "automaticPlaceholder": "Hiçbir şey otomatik çalışmıyor",
+        "kinds": {
+          "cleanUp": "Yeni malzemeleri temizle",
+          "cleanUpDescription": "Yazımları birleştir, bir üst öğe ve sade ad belirle, gıda olmayanı kaldır",
+          "nutrition": "Eksik besin değerlerini doldur",
+          "nutritionDescription": "Malzemenin hiçbirine sahip olmadığı durumlarda 100 g başına makroları tahmin et",
+          "conversions": "Eksik dönüşümleri doldur",
+          "conversionsDescription": "Malzemenin hiçbirine sahip olmadığı durumlarda yoğunluk ve adet ağırlığını tahmin et",
+          "icon": "Eksik simgeleri çiz",
+          "iconDescription": "Yalnızca gösterecek bir simgesi olmayan malzeme için, üst öğesinin bile olmadığı"
+        },
+        "cleanUpCatalogue": {
+          "title": "Kataloğu temizle",
+          "description": "Katalogda zaten bulunan malzemeler hakkında AI'ya sor.",
+          "running": "Bir temizlik çalışıyor. İş kuyruğundan takip et.",
+          "button": "Kataloğu temizle",
+          "intro": "AI yazımları birleştirir, üst öğeleri ve sade adları belirler, gıda olmayanı kaldırır. Her değişiklik, Geri Al seçeneğiyle AI Tarafından Değiştirildi altında listelenir.",
+          "scopeLabel": "Hangi malzemeler",
+          "scopes": {
+            "recipe-foods": "Tarif gıdaları",
+            "recipe-foods-description": "Tariflerin getirdiği, kimsenin karar vermediği malzemeler",
+            "whole-catalogue": "Tüm katalog",
+            "whole-catalogue-description": "İnsanların karar verdiği veya geri aldığı şeyleri geçersiz kılarak, yerleşik olanlar dahil her malzeme. Yerleşik olanlar asla kaldırılmaz."
+          },
+          "count": "{count, plural, one {AI # malzeme hakkında soracak.} other {AI # malzeme hakkında soracak.}}",
+          "start": "Temizle",
+          "started": "{count, plural, one {# malzeme temizleniyor} other {# malzeme temizleniyor}}",
+          "error": "Temizlik başlatılamadı"
+        },
+        "fillGaps": {
+          "title": "Boşlukları doldur",
+          "description": "AI'nın malzemelerde eksik olanı doldurmasına izin ver.",
+          "running": "Boşlukları doldurma çalışıyor. İş kuyruğundan takip et.",
+          "button": "Boşlukları doldur",
+          "intro": "Katalogdaki her malzeme için AI, yalnızca kendine ait hiçbir şeyi olmayanı doldurur. Bir malzemenin zaten sahip olduğu asla değiştirilmez.",
+          "kindsLabel": "Ne doldurulacak",
+          "kinds": {
+            "nutrition": "Besin değerleri",
+            "conversions": "Dönüşümler",
+            "icons": "Simgeler"
+          },
+          "count": "{count, plural, =0 {Doldurulacak bir şey yok} one {# malzeme} other {# malzeme}}",
+          "start": "Boşlukları doldur",
+          "started": "Boşluklar dolduruluyor. İş kuyruğundan takip et.",
+          "error": "Boşlukları doldurma başlatılamadı"
+        }
+      }
+    },
+    "aiConfig": {
+      "enableAI": "AI özelliklerini etkinleştir",
+      "enableAIDescription": "Yapılandırılmamış içerikten tarif çıkarmak için AI kullan",
+      "configureWarning": "AI özelliklerini etkinleştirmek için aşağıdaki AI sağlayıcı ayarlarını yapılandır.",
+      "provider": "AI sağlayıcı",
+      "providers": {
+        "openai": "OpenAI",
+        "azure": "Azure OpenAI",
+        "anthropic": "Anthropic",
+        "google": "Google AI",
+        "mistral": "Mistral AI",
+        "deepseek": "DeepSeek",
+        "perplexity": "Perplexity",
+        "groq": "Groq",
+        "ollama": "Ollama (yerel)",
+        "lmStudio": "LM Studio (yerel)",
+        "genericOpenai": "Genel OpenAI uyumlu"
+      },
+      "endpointUrl": "Uç nokta URL'si",
+      "azureEndpoint": "Azure kaynak URL'si (isteğe bağlı)",
+      "azureEndpointDescription": "Özel Azure OpenAI uç noktası. Varsayılan için boş bırak.",
+      "model": "Model",
+      "visionModel": "Görü modeli (isteğe bağlı)",
+      "visionModelDescription": "İsteğe bağlı: görsel/görü görevleri için farklı bir model kullan. Yukarıdaki modeli kullanmak için boş bırak.",
+      "apiKey": "API anahtarı",
+      "apiKeyPlaceholder": "API anahtarını gir",
+      "temperature": "Sıcaklık: {value}",
+      "temperatureLabel": "Sıcaklık",
+      "temperatureHint": "Düşük = daha odaklı, Yüksek = daha yaratıcı",
+      "maxTokens": "Maksimum belirteç",
+      "requestTimeout": "İstek zaman aşımı (ms)",
+      "alwaysUseAI": "Her zaman AI ile içe aktar",
+      "alwaysUseAIDescription": "Yapılandırılmış ayrıştırıcıları atla ve tarifleri yalnızca AI ile çıkar",
+      "connectionSuccess": "Bağlantı başarılı",
+      "vision": "görü",
+      "automaticEnrichment": "Otomatik tarif zenginleştirme",
+      "automaticEnrichmentDescription": "Yeni tariflerde hangi AI zenginleştirmelerinin çalıştığı. Üyeler yine de her birini elle çalıştırabilir.",
+      "automaticEnrichmentPlaceholder": "Hiçbir şey otomatik çalışmıyor",
+      "automaticEnrichmentKinds": {
+        "autoTagging": "Otomatik Etiketleme",
+        "autoTaggingDescription": "Mevcut etiketleri kaldırmadan yeni tariflere AI önerisi etiketler ekle",
+        "allergyDetection": "Alerjen tespiti",
+        "allergyDetectionDescription": "Tarifleri içe aktarırken alerjiyle ilgili etiketleri otomatik olarak ekle",
+        "autoCategorization": "Otomatik Kategorilendirme",
+        "autoCategorizationDescription": "Kategorisi olmayan yeni tariflere öğün kategorileri belirle",
+        "nutritionEstimation": "Besin değeri tahmini",
+        "nutritionEstimationDescription": "Hiç besin değeri sağlamayan yeni tarifler için kalori, yağ, karbonhidrat ve protein tahmini yap",
+        "recipeProvenance": "Tarif kökeni",
+        "recipeProvenanceDescription": "Yeni tarifler için ülke, bölge, mutfakları ve kısa bir notu belirle, yalnızca eksik olanı doldurarak",
+        "ingredientLinking": "Malzeme bağlama",
+        "ingredientLinkingDescription": "Malzemesi olmayan adımları kullandıkları malzeme satırlarına bağla",
+        "imageGeneration": "Görsel oluşturma",
+        "imageGenerationDescription": "Hiç görseli olmayan yeni tarifler için yemeğin resmini çiz"
+      },
+      "tagStrategy": "Etiket stratejisi",
+      "tagStrategyDescription": "Otomatik etiketlemenin hangi etiketleri kullanabileceği, otomatik mi yoksa elle mi çalıştığı",
+      "tagStrategies": {
+        "predefined": "Yalnızca önceden tanımlı etiketler",
+        "predefinedDb": "Önceden tanımlı + mevcut etiketler",
+        "freeform": "AI yeni etiketler oluşturabilir"
+      },
+      "cuisineStrategy": "Mutfak stratejisi",
+      "cuisineStrategyDescription": "Köken çıkarımının kelime dağarcığına yeni mutfaklar ekleyip ekleyemeyeceği ya da yalnızca ondan seçip seçemeyeceği",
+      "cuisineStrategies": {
+        "existing": "Yalnızca mevcut mutfaklar",
+        "extend": "AI yeni mutfaklar ekleyebilir"
+      }
+    },
+    "modelListing": {
+      "empty": "Hiçbir model dönmedi. API anahtarını veya uç noktayı kontrol et ya da bir model adı yaz.",
+      "refused": "{provider} isteği reddetti ({status}). API anahtarını kontrol et.",
+      "unreachable": "{provider} öğesine ulaşılamadı. Uç noktayı kontrol et."
+    },
+    "videoConfig": {
+      "enableVideo": "Video ayrıştırmayı etkinleştir",
+      "enableVideoDescription": "TikTok, Instagram, YouTube Shorts, Facebook, Pinterest ve daha fazlasından tarif çıkar",
+      "configureWarning": "Video işlemeyi etkinleştirmek için aşağıda bir transkripsiyon sağlayıcısı yapılandır.",
+      "aiDisabledWarning": "Video işlemeyi açmadan önce AI yapılandırmasını etkinleştir.",
+      "maxLength": "Maksimum video uzunluğu (saniye)",
+      "maxLengthDescription": "Daha uzun videoların işlenmesi daha fazla zaman ve kaynak gerektirir",
+      "maxFileSize": "Maksimum video dosya boyutu",
+      "maxFileSizeUnit": "MB",
+      "maxFileSizeDescription": "İndirilen video dosyaları için maksimum boyut",
+      "ytDlpVersion": "yt-dlp sürümü",
+      "ytDlpVersionDescription": "Bu sunucunun çalıştırdığı yt-dlp sürümü. Burada değiştirilemez.",
+      "ytDlpVersionMissing": "yt-dlp ikili dosyası bulunamadı",
+      "ytDlpVersionUnknown": "Kontrol edilemedi",
+      "ytDlpVersionLoading": "Kontrol ediliyor …",
+      "ytDlpProxy": "yt-dlp proxy",
+      "ytDlpProxyDescription": "yt-dlp için HTTP/SOCKS5 proxy",
+      "transcription": "Transkripsiyon",
+      "transcriptionDescription": "Tarif çıkarma için video sesini metne dönüştür",
+      "transcriptionProvider": "Transkripsiyon sağlayıcısı",
+      "transcriptionProviders": {
+        "disabled": "Devre dışı",
+        "openai": "OpenAI Whisper",
+        "groq": "Groq Whisper",
+        "mistral": "Mistral Voxtral",
+        "azure": "Azure OpenAI Whisper",
+        "ollama": "Ollama",
+        "genericOpenai": "Genel OpenAI uyumlu"
+      },
+      "transcriptionEndpoint": "Uç nokta URL'si",
+      "transcriptionEndpointPlaceholderGeneric": "http://localhost:8000 (faster-whisper-server) veya http://localhost:8080 (LocalAI)",
+      "transcriptionEndpointDescription": "Whisper destekli OpenAI uyumlu uç nokta ya da Ollama uç noktası",
+      "transcriptionModel": "Model",
+      "transcriptionModelDescription": "Transkripsiyon için kullanılacak model",
+      "transcriptionModelPlaceholder": "Bir model adı seç ya da gir",
+      "transcriptionApiKey": "API anahtarı",
+      "transcriptionApiKeyDescription": "Ayarlanmazsa AI Yapılandırması API anahtarına döner",
+      "transcriptionApiKeyPlaceholder": "AI yapılandırma anahtarını kullanmak için boş bırak",
+      "transcriptionApiKeyOptional": "API anahtarı (isteğe bağlı)",
+      "transcriptionApiKeyOptionalDescription": "Çoğu yerel Whisper sunucusu API anahtarı gerektirmez",
+      "transcriptionApiKeyOptionalPlaceholder": "Yerel sunucular için boş bırak"
+    },
+    "pageRenderers": {
+      "title": "Sayfa işleyicileri",
+      "description": "Düz bir fetch'in okuyamadığı sayfaları okuyan tarayıcılar. Önce Obscura denenir, sonra Chromium tarayıcı, sonra çözücü.",
+      "obscura": "Obscura",
+      "obscuraDescription": "Norish ile birlikte gelen başsız tarayıcı.",
+      "obscuraEndpoint": "Obscura uç noktası",
+      "cdpToken": "CDP belirteci",
+      "cdpTokenDescription": "obscura hizmetindeki ile aynı belirteç.",
+      "chromium": "Chromium tarayıcı",
+      "chromiumDescription": "CDP uç noktası olan herhangi bir Chromium.",
+      "chromiumEndpoint": "Chromium uç noktası",
+      "solver": "FlareSolverr veya Byparr",
+      "solverDescription": "Tarayıcılar başarısız olduğunda denenir. Site kimlik doğrulama belirteçlerini asla almaz.",
+      "solverEndpoint": "Çözücü uç noktası",
+      "allowPrivateAddresses": "Özel adreslere izin ver",
+      "allowPrivateAddressesDescription": "İçe aktarmaların yerel ağına ulaşmasına izin ver. Obscura bunları her hâlükârda reddeder.",
+      "navigationTimeout": "Gezinme zaman aşımı (ms)",
+      "navigationTimeoutDescription": "Bir işleyiciye bir sayfayı yüklemesi için ne kadar süre verildiği.",
+      "connectionSuccess": "Bağlantı başarılı"
+    },
+    "imageGenerationConfig": {
+      "description": "Görseller kendi sağlayıcısına ihtiyaç duyar, çünkü çoğu AI sağlayıcısı çizemez.",
+      "provider": "Görsel sağlayıcı",
+      "providers": {
+        "disabled": "Devre dışı",
+        "openai": "OpenAI",
+        "google": "Google AI",
+        "azure": "Azure OpenAI",
+        "ollama": "Ollama (yerel)",
+        "lmStudio": "LM Studio",
+        "genericOpenai": "Genel OpenAI uyumlu"
+      },
+      "endpoint": "Uç nokta URL'si",
+      "endpointOptional": "İsteğe bağlı: özel Azure kaynak URL'si",
+      "apiKey": "API anahtarı",
+      "apiKeyPlaceholder": "API anahtarını gir...",
+      "apiKeyInherited": "AI yapılandırmandaki API anahtarı kullanılıyor.",
+      "model": "Görsel modeli",
+      "modelPlaceholder": "örn. gpt-image-1",
+      "modelDescription": "Resmi çizen model. Bir metin modeli değil, bir görsel modeli olmalı.",
+      "fallbackHint": "AI yapılandırmanla aynı sağlayıcı: burada ayarlamadığın sürece uç nokta ve API anahtarı ona döner."
+    },
+    "decisionConfig": {
+      "provider": "Karar sağlayıcı",
+      "providers": {
+        "disabled": "Devre dışı",
+        "typesafe": "TypeSafe AI"
+      },
+      "apiKey": "API anahtarı",
+      "apiKeyPlaceholder": "API anahtarını gir...",
+      "apiKeyDescription": "typesafe.ai'deki hesabından bir anahtar al",
+      "model": "Karar modeli",
+      "endpoint": "Uç nokta URL'si",
+      "endpointDescription": "Bir proxy ya da ağ geçidi için; aksi halde boş bırak.",
+      "uses": "Karar modelini şunlar için kullan",
+      "usesPlaceholder": "Hiçbiri",
+      "useNames": {
+        "autoCategorization": "Otomatik Kategorilendirme",
+        "autoCategorizationDescription": "Bir tarifin hanenin hangi kategorisine ait olduğuna karar ver",
+        "autoTagging": "Otomatik Etiketleme",
+        "autoTaggingDescription": "Önceden tanımlı listeden etiket seç ve AI'nın önerdiği her etiketi onayla",
+        "allergyDetection": "Alerjen tespiti",
+        "allergyDetectionDescription": "Bir tarifin hangi hane alerjenlerini içerdiğine karar ver",
+        "recipeProvenance": "Tarif kökeni",
+        "recipeProvenanceDescription": "Not yazılmadan önce ülkeyi ve mutfakları belirle",
+        "groceryLinking": "Market bağlama",
+        "groceryLinkingDescription": "Bir mağazanın sunduğu ürünleri sırala ve emin olduğu birini bağla",
+        "ingredientResolution": "Malzeme çözümleme",
+        "ingredientResolutionDescription": "Yeni bir malzeme adının Norish'in zaten bildiği bir gıda olup olmadığına karar ver",
+        "validateEnrichments": "Zenginleştirmeleri doğrula",
+        "validateEnrichmentsDescription": "Her zenginleştirme çalıştırmasının kendi iddialarını yazılmadan önce kontrol et"
+      },
+      "connectionSuccess": "Bağlantı başarılı"
+    },
+    "promptsConfig": {
+      "recipeExtraction": "Tarif çıkarma promptu",
+      "recipeExtractionDescription": "Bu prompt, web sayfalarından veya video transkriptlerinden tarif verisi çıkarılırken kullanılır.",
+      "recipeExtractionPlaceholder": "Tarif çıkarma promptunu gir...",
+      "imageExtraction": "Görsel çıkarma promptu",
+      "imageExtractionDescription": "Bu prompt, yüklenen görsellerden (bir tarif defterinin fotoğrafları veya bir tarif kartı gibi) tarif verisi çıkarılırken kullanılır.",
+      "imageExtractionPlaceholder": "Görsel çıkarma promptunu gir...",
+      "unitConversion": "Birim dönüştürme promptu",
+      "unitConversionDescription": "Bu prompt, tarif ölçülerini metrik ve ABD sistemleri arasında dönüştürürken kullanılır. Kullanılabilir değişkenler: sourceSystem, targetSystem, units",
+      "unitConversionPlaceholder": "Birim dönüştürme promptunu gir...",
+      "nutritionEstimation": "Besin değeri tahmini promptu",
+      "nutritionEstimationDescription": "Bu prompt, bir tarif için besin değeri bilgisi tahmin edilirken kullanılır. Kullanılabilir değişkenler: recipeName, servings, ingredients",
+      "nutritionEstimationPlaceholder": "Besin değeri tahmini promptunu gir...",
+      "autoTagging": "Otomatik etiketleme promptu",
+      "autoTaggingDescription": "Bu prompt, içe aktarılan tarifler için etiket oluşturmak üzere kullanılır. Etiketleme kurallarını ve önceden tanımlı etiket listesini tanımla.",
+      "autoTaggingPlaceholder": "Otomatik etiketleme promptunu gir...",
+      "autoCategorization": "Otomatik kategorilendirme promptu",
+      "autoCategorizationDescription": "Bu prompt, tarifleri hanenin kategorilerine sıralamak için kullanılır.",
+      "autoCategorizationPlaceholder": "Otomatik kategorilendirme promptunu gir...",
+      "allergyDetection": "Alerjen tespiti promptu",
+      "allergyDetectionDescription": "Bu prompt, hanenin yapılandırdığı alerjenleri bir tarifin malzemelerinde tespit etmek için kullanılır.",
+      "allergyDetectionPlaceholder": "Alerjen tespiti promptunu gir...",
+      "recipeProvenance": "Tarif kökeni promptu",
+      "recipeProvenanceDescription": "Bu prompt, bir tarifin nereden geldiğini bulmak için kullanılır. Oluşturduğu not, tarifin kendi dilinde yazılır. Kullanılabilir değişkenler: recipeName, description, ingredients",
+      "recipeProvenancePlaceholder": "Tarif Kökeni promptunu gir...",
+      "ingredientLinking": "Malzeme bağlama promptu",
+      "ingredientLinkingDescription": "Her adımı kullandığı malzeme satırlarına bağlarken kullanılır",
+      "ingredientLinkingPlaceholder": "Malzemeleri adımlara bağlamak için prompt...",
+      "ingredientResolution": "Malzeme çözümleme promptu",
+      "ingredientResolutionDescription": "AI yeni bir malzeme adını okuduğunda, ad ve dosyalandığı üst öğe sonrasına eklenerek dil modeline gönderilir. Bunun tek bir gıda mı, birkaç gıda mı, yoksa hiç gıda mı olmadığını söyler.",
+      "ingredientResolutionPlaceholder": "Malzeme adlarını tanımak için prompt...",
+      "ingredientMatch": "Malzeme eşleştirme promptu",
+      "ingredientMatchDescription": "AI'nın adları katalogta birkaç gıda bulduğunda ya da yalnızca bir harf farklı yazılmış gıdalar bulduğunda, ad ve bu gıdalar sonrasına eklenerek dil modeline gönderilir. Adın bunlardan hangisi olduğunu, varsa, söyler.",
+      "ingredientMatchPlaceholder": "Malzeme adlarını katalog gıdalarıyla eşleştirmek için prompt...",
+      "imageGenerationBrief": "Görsel özeti promptu",
+      "imageGenerationBriefDescription": "Resmi oluşturulmadan önce bir tarifi kısa bir görsel özete dönüştürmek için kullanılır. Tarif, promptun sonrasına eklenir.",
+      "imageGenerationBriefPlaceholder": "Görsel özetini yazmak için prompt...",
+      "imageGenerationStyle": "Görsel stili promptu",
+      "imageGenerationStyleDescription": "Görsel özeti sonrasına eklenerek görsel modeline gönderilir. Her oluşturulan resmin paylaştığı görünümü belirler.",
+      "imageGenerationStylePlaceholder": "Görsel stili için prompt...",
+      "ingredientIconStyle": "Malzeme simgesi stili promptu",
+      "ingredientIconStyleDescription": "Bir malzemenin simgesi çizildiğinde, gıdanın adı ve neyin bir türü olduğu sonrasına eklenerek görsel modeline gönderilir. Her çizilen simgenin paylaştığı görünümü belirler.",
+      "ingredientIconStylePlaceholder": "Malzeme simgesi stili için prompt...",
+      "ingredientPlainName": "Malzeme adı temizleme promptu",
+      "ingredientPlainNameDescription": "AI bir malzemenin adını temizlediğinde, ad ve diğer yazımları sonrasına eklenerek dil modeline gönderilir. Bir addan neyin çıkarılacağını ve neyin tutulacağını söyler.",
+      "ingredientPlainNamePlaceholder": "Malzeme adlarını temizlemek için prompt...",
+      "ingredientSpellingCheck": "Malzeme çevirisi kontrol promptu",
+      "ingredientSpellingCheckDescription": "Tüm kataloğun bir Temizliği tarafından, insanların, içe aktarmaların ya da birleştirmelerin eklediği çevirileri olan her katalog malzemesi için, malzeme, bu çeviriler ve her birini kullanan bir tarif satırı sonrasına eklenerek dil modeline gönderilir. Bunlardan hangisinin malzemeyi, hiçbir gıdayı ya da başka bir gıdayı adlandırdığını söyler.",
+      "ingredientSpellingCheckPlaceholder": "Malzeme çevirilerini kontrol etmek için prompt...",
+      "ingredientNutrition": "Malzeme besin değeri promptu",
+      "ingredientNutritionDescription": "Besin değeri, yoğunluk ya da adet ağırlığı eksik olan, AI'nın doldurabileceği bir malzeme için, malzeme ve neyin bir türü olduğu sonrasına eklenerek dil modeline gönderilir. Yalnızca malzemede eksik olanı tahmin eder.",
+      "ingredientNutritionPlaceholder": "Bir malzemenin besin değerini tahmin etmek için prompt..."
+    },
+    "unsavedChanges": "Kaydedilmemiş değişiklikler",
+    "jsonEditor": {
+      "placeholder": "JSON yapılandırması gir...",
+      "invalidJson": "Geçersiz JSON biçimi"
+    },
+    "jobQueue": {
+      "title": "İş kuyrukları",
+      "description": "Tüm kuyruklardaki arka plan işlerini izle: durum, mevcut adım, süre ve hatalar.",
+      "empty": "İş bulunamadı",
+      "filters": {
+        "queue": "Kuyruk",
+        "allQueues": "Tüm kuyruklar"
+      },
+      "status": {
+        "waiting": "Bekliyor",
+        "active": "Aktif",
+        "delayed": "Ertelendi",
+        "completed": "Tamamlandı",
+        "failed": "Başarısız",
+        "cancelled": "İptal edildi",
+        "prioritized": "Önceliklendirildi",
+        "unknown": "Bilinmiyor",
+        "hanging": "Takılı kaldı"
+      },
+      "stepStatus": {
+        "done": "Tamamlandı",
+        "failed": "Başarısız",
+        "running": "Çalışıyor",
+        "skipped": "Atlandı",
+        "pending": "Bekliyor"
+      },
+      "steps": {
+        "dedupe-check": "Mevcutları kontrol et",
+        "fetch-allergies": "Alerjenleri getir",
+        "parsing": "Tarifi ayrıştır",
+        "saving": "Tarifi kaydet",
+        "post-processing": "Son işleme",
+        "preparing-images": "Görselleri hazırla",
+        "ai-extraction": "AI çıkarımı",
+        "parsing-text": "Yapıştırılan metni ayrıştır",
+        "creating-recipes": "Tarifleri oluştur",
+        "ai-request": "AI isteği",
+        "syncing-event": "Takvim etkinliğini senkronize et",
+        "deleting-event": "Takvim etkinliğini sil",
+        "running": "Görevi çalıştır",
+        "searching": "Mağazada ara",
+        "reading-product": "Ürün sayfasını oku",
+        "saving-link": "Bağlantıyı kaydet",
+        "asking-ai": "Gıda hakkında AI'ya sor",
+        "drawing-icon": "Gıdanın simgesini çiz",
+        "filling-gaps": "Gıdanın eksiklerini doldur",
+        "naming": "Gıdanın adını temizle"
+      },
+      "queues": {
+        "recipe-import": "Tarif içe aktarma",
+        "image-recipe-import": "Görsel içe aktarma",
+        "paste-recipe-import": "Yapıştırma içe aktarma",
+        "nutrition-estimation": "Besin değeri tahmini",
+        "auto-tagging": "Otomatik etiketleme",
+        "auto-categorization": "Otomatik kategorilendirme",
+        "allergy-detection": "Alerjen tespiti",
+        "recipe-provenance": "Tarif kökeni",
+        "ingredient-linking": "Malzeme bağlama",
+        "caldav-sync": "CalDAV senkronizasyonu",
+        "scheduled-tasks": "Zamanlanmış görevler",
+        "image-generation": "Görsel oluşturma",
+        "store-lookup": "Mağaza arama",
+        "ingredient-review": "Malzemeler hakkında AI'ya sor",
+        "ingredient-icons": "Malzeme simgelerini çiz",
+        "ingredient-fill": "Malzeme eksiklerini doldur",
+        "enrich-all-recipes": "Toplu zenginleştirme"
+      },
+      "summary": {
+        "failed": "{count} başarısız"
+      },
+      "table": {
+        "job": "İş",
+        "status": "Durum",
+        "step": "Adım",
+        "duration": "Süre",
+        "created": "Oluşturulma",
+        "runsAt": "{time} çalışır"
+      },
+      "detail": {
+        "title": "İş ayrıntıları",
+        "notFound": "İş bulunamadı. Temizlenmiş olabilir.",
+        "cancelledNote": "Bir yönetici bu işi iptal etti.",
+        "sections": {
+          "error": "Hata",
+          "pipelineSteps": "Hat adımları",
+          "input": "Girdi",
+          "logs": "Günlükler",
+          "errors": "Hatalar"
+        },
+        "fields": {
+          "queue": "Kuyruk",
+          "jobId": "İş Kimliği",
+          "description": "Açıklama",
+          "recipe": "Tarif",
+          "created": "Oluşturulma",
+          "started": "Başlama",
+          "finished": "Bitiş",
+          "duration": "Süre",
+          "attempts": "Deneme",
+          "models": "Modeller",
+          "tokens": "Belirteçler",
+          "runsAt": "Çalışma zamanı",
+          "nextRun": "Sonraki çalışma"
+        },
+        "modelTokens": "{tokens} belirteç",
+        "attempt": "{number}. deneme",
+        "stackTrace": "Yığın izleme"
+      },
+      "actions": {
+        "retry": "Tekrar dene",
+        "cancel": "Durdur",
+        "cancelling": "Durduruluyor…",
+        "remove": "Kaldır"
+      },
+      "removeModal": {
+        "message": "Bu iş kalıcı olarak kaldırılsın mı?"
+      },
+      "retention": {
+        "title": "İş saklama",
+        "keepCompleted": "Tamamlanan işleri sakla",
+        "keepFailed": "Başarısız işleri sakla",
+        "maxAgeDays": "Maksimum yaş (gün)",
+        "description": "Kuyruk başına kaç tamamlanmış iş saklanacağı."
+      },
+      "pagination": "Sayfa {current} / {total}"
+    },
+    "toasts": {
+      "localesSaved": "Dil ayarları kaydedildi",
+      "localesError": "Dil ayarları kaydedilemedi",
+      "userDeleted": "{name} silindi",
+      "pageRenderersSaved": "Sayfa işleyicileri kaydedildi",
+      "pageRenderersError": "Sayfa işleyicileri kaydedilemedi"
+    }
+  },
+  "archiveExport": {
+    "progress": "Dışa aktarılıyor… {size}",
+    "errors": {
+      "failedTitle": "Dışa aktarma başarısız",
+      "failedDescription": "Tarif Arşivi indirilemedi. Lütfen tekrar dene.",
+      "signedOut": "Oturumunun süresi doldu. Dışa aktarmak için tekrar giriş yap."
+    }
+  },
+  "mobile": {
+    "connections": "Bağlantılar",
+    "app": "Uygulama",
+    "server": "Sunucu",
+    "support": "Destek",
+    "changeServer": {
+      "title": "Sunucu değiştirilsin mi?",
+      "description": "Bu sunucudan çıkış yapılacaksın.",
+      "action": "Sunucuyu değiştir"
+    },
+    "versionServer": "Sunucu {server}",
+    "offlineReason": "Çevrimdışı · değişiklikler durduruldu",
+    "avatarHint": "Değiştirmek için fotoğrafına dokun",
+    "changePhoto": "Fotoğrafı değiştir",
+    "accountGroup": "Hesabın",
+    "phonesGroup": "Telefonlarda"
+  },
+  "content": {
+    "ariaLabel": "İçerik",
+    "listPicker": "Liste",
+    "lists": {
+      "tags": "Etiketler",
+      "cuisines": "Mutfaklar",
+      "categories": "Kategoriler",
+      "ingredients": "Malzemeler"
+    },
+    "search": {
+      "tags": "Etiket ara",
+      "cuisines": "Mutfak ara",
+      "categories": "Kategori ara"
+    },
+    "show": "Göster",
+    "all": "Tümü",
+    "unused": "Kullanılmayan",
+    "recipes": "{count, plural, =0 {Kullanılmıyor} one {# tarif} other {# tarif}}",
+    "sections": {
+      "ownCuisines": "Mutfakların",
+      "ownCategories": "Kategorilerin",
+      "builtIn": "Yerleşik"
+    },
+    "help": {
+      "server": "Sunucu yöneticin bunları her hane için yönetiyor",
+      "serverAdmin": "Bu sunucudaki her haneye bunlar sunulur. Bir yönetici olarak bunları sen yönetirsin.",
+      "builtIn": "Yerleşik kategoriler her sunucuda aynıdır ve değiştirilemez"
+    },
+    "readOnly": "Salt okunur",
+    "empty": {
+      "tags": "Henüz etiket yok",
+      "cuisines": "Henüz mutfak yok",
+      "categories": "Henüz kategori yok"
+    },
+    "nothingUnused": "Kullanılmayan bir şey yok",
+    "noMatch": "Hiçbir şey eşleşmiyor",
+    "loadFailed": "Bu liste yüklenemedi",
+    "listOffline": "Bu liste için internet bağlantısı gerekiyor",
+    "offline": "Bu listeyi çevrimiçiyken değiştirebilirsin.",
+    "panel": {
+      "addTitle": {
+        "tag": "Etiket ekle",
+        "cuisine": "Mutfak ekle",
+        "category": "Kategori ekle",
+        "ingredient": "Malzeme ekle"
+      },
+      "editTitle": {
+        "tag": "Etiketi düzenle",
+        "cuisine": "Mutfağı düzenle",
+        "category": "Kategoriyi düzenle"
+      },
+      "server": "Sunucu",
+      "name": "Ad",
+      "usedBy": "Kullanan",
+      "usedByOwn": "{count, plural, =0 {Tariflerinde kullanılmıyor} one {Tariflerinden #'i} other {Tariflerinden #'i}}",
+      "already": {
+        "tag": "Zaten bir etiket",
+        "cuisine": "Zaten bir mutfak",
+        "category": "Zaten bir kategori",
+        "ingredient": "Zaten bir malzeme"
+      },
+      "addTo": "Şuraya ekle",
+      "toHousehold": "Hanen",
+      "toServer": "Bu sunucudaki her hane",
+      "serverReadOnly": "Sunucu yöneticin bu mutfağı her hane için yönetiyor.",
+      "serverEditable": "Bu sunucudaki her haneye bu mutfak sunulur.",
+      "merge": "“{target}” zaten var. Birleştirmek {count, plural, =0 {{name} öğesini kaldırır} one {{name} öğesinin # tarifini ona taşır} other {{name} öğesinin # tarifini ona taşır}}.",
+      "mergeAction": "Birleştir",
+      "tooLong": "Adlar en fazla {max} karakter olabilir.",
+      "failed": "Kaydedilemedi. Tekrar dene.",
+      "stale": "Kaydedilmedi: önce başka bir yerden değiştirildi"
+    },
+    "delete": {
+      "title": "“{name}” silinsin mi?",
+      "body": "{count, plural, =0 {Hiçbir tarif kullanmıyor.} one {# tariften kaldırılır. Tarif kalır.} other {# tariften kaldırılır. Tarifler kalır.}}",
+      "bodyServer": "{count, plural, =0 {Hiçbir tarif kullanmıyor.} one {Bu sunucudaki her hanede # tariften kaldırılır. Tarif kalır.} other {Bu sunucudaki her hanede # tariften kaldırılır. Tarifler kalır.}}",
+      "countFailed": "Bunu kullanan tarifler sayılamadı. Tekrar dene.",
+      "failed": "Silinemedi. Tekrar dene.",
+      "action": {
+        "tag": "Etiketi sil",
+        "cuisine": "Mutfağı sil",
+        "category": "Kategoriyi sil"
+      }
+    },
+    "countCell": "{count, plural, =0 {Kullanılmıyor} other {#}}",
+    "count": {
+      "tag": "{count, plural, one {# etiket} other {# etiket}}",
+      "ingredient": "{count, plural, one {# malzeme} other {# malzeme}}"
+    },
+    "countUnused": {
+      "tag": "{count, plural, one {# kullanılmayan etiket} other {# kullanılmayan etiket}}"
+    },
+    "menu": {
+      "rename": "Yeniden adlandır",
+      "showRecipes": "Tarifleri göster"
+    }
+  }
+}
